@@ -1,37 +1,8 @@
 {
-  "date": "2026-11-29",
-  "generatedAt": "2026-11-29T02:51:30.425688+00:00",
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T03:09:35.141631+00:00",
   "focus": "Recommender systems, recommendation, retrieval, ranking, and related ML/DL papers",
   "items": [
-    {
-      "id": "2611.20268",
-      "title": "GNN-Based Deep Reinforcement Learning for Coastal Emergency Response under Extreme Water Levels",
-      "url": "http://arxiv.org/abs/2611.20268v1",
-      "source": "arXiv",
-      "published": "2026-11-15",
-      "authors": [
-        "Marcello Sano",
-        "Samuele Casagrande",
-        "Davide Ferrario",
-        "Sebastiano Vascon",
-        "Silvia Torresan",
-        "Andrea Critto"
-      ],
-      "venue": "",
-      "citationCount": null,
-      "influentialCitationCount": null,
-      "discussionCount": null,
-      "score": 70.0,
-      "reasons": [
-        "推薦システム",
-        "グラフ推薦",
-        "LLM x 推薦",
-        "強化学習",
-        "新着 arXiv"
-      ],
-      "summary": "When a storm surge approaches a coastal town, the emergency plan must be put into action quickly using water-level forecasts, flood extent, road access, vulnerable residents and shelters. Bringing this information...",
-      "requestUrl": "https://github.com/rabbit-313/paper-read/issues/new?title=Generate+translation+and+slides+for+2611.20268&body=%23%23+Paper+generation+request%0A%0A-+Paper+ID%3A+2611.20268%0A-+Title%3A+GNN-Based+Deep+Reinforcement+Learning+for+Coastal+Emergency+Response+under+Extreme+Water+Levels%0A-+URL%3A+http%3A%2F%2Farxiv.org%2Fabs%2F2611.20268v1%0A-+Source%3A+arXiv%0A%0A%23%23+Outputs%0A%0A-+%5Bx%5D+Japanese+translation+HTML%2FMarkdown%0A-+%5Bx%5D+Ochiai-format+summary+slides%0A%0A%23%23+Notes%0A%0ACreated+from+the+Paper+Read+recommendation+page.&labels=paper-generate"
-    },
     {
       "id": "2611.30423",
       "title": "Automated Call for Action: RAG-Based Environmental Law Enforcement Screening System",
@@ -116,35 +87,6 @@
       "requestUrl": "https://github.com/rabbit-313/paper-read/issues/new?title=Generate+translation+and+slides+for+2611.28604&body=%23%23+Paper+generation+request%0A%0A-+Paper+ID%3A+2611.28604%0A-+Title%3A+MADRec%3A+Reliable+Multi-Agent+Reasoning+with+Evidence-Grounded+Debate+for+Recommendation%0A-+URL%3A+http%3A%2F%2Farxiv.org%2Fabs%2F2611.28604v1%0A-+Source%3A+arXiv%0A%0A%23%23+Outputs%0A%0A-+%5Bx%5D+Japanese+translation+HTML%2FMarkdown%0A-+%5Bx%5D+Ochiai-format+summary+slides%0A%0A%23%23+Notes%0A%0ACreated+from+the+Paper+Read+recommendation+page.&labels=paper-generate"
     },
     {
-      "id": "2611.26096",
-      "title": "From Sessions to Serving: Integrating LLM-Based Embeddings into Retrieval for Production Content Recommendation",
-      "url": "http://arxiv.org/abs/2611.26096v1",
-      "source": "arXiv",
-      "published": "2026-11-19",
-      "authors": [
-        "Zhixiong Hu",
-        "Meng Li",
-        "Maggie Zhang",
-        "Deborshi Goswami",
-        "David Bailey",
-        "James Bradley"
-      ],
-      "venue": "",
-      "citationCount": null,
-      "influentialCitationCount": null,
-      "discussionCount": null,
-      "score": 70.0,
-      "reasons": [
-        "推薦システム",
-        "ランキング",
-        "検索・ retrieval",
-        "LLM x 推薦",
-        "新着 arXiv"
-      ],
-      "summary": "Personalized content recommendation on large marketplace websites must reconcile heterogeneous candidate content (e.g., customer stories, product pages, industry pages, and learning content) with sparse, fast-changing...",
-      "requestUrl": "https://github.com/rabbit-313/paper-read/issues/new?title=Generate+translation+and+slides+for+2611.26096&body=%23%23+Paper+generation+request%0A%0A-+Paper+ID%3A+2611.26096%0A-+Title%3A+From+Sessions+to+Serving%3A+Integrating+LLM-Based+Embeddings+into+Retrieval+for+Production+Content+Recommendation%0A-+URL%3A+http%3A%2F%2Farxiv.org%2Fabs%2F2611.26096v1%0A-+Source%3A+arXiv%0A%0A%23%23+Outputs%0A%0A-+%5Bx%5D+Japanese+translation+HTML%2FMarkdown%0A-+%5Bx%5D+Ochiai-format+summary+slides%0A%0A%23%23+Notes%0A%0ACreated+from+the+Paper+Read+recommendation+page.&labels=paper-generate"
-    },
-    {
       "id": "2609.05748",
       "title": "A Multi-Source Ensemble Approach to Candidate Generation for Alternative Vacation Rental Property Recommendations",
       "url": "http://arxiv.org/abs/2609.05748v1",
@@ -197,7 +139,7 @@
         "ランキング",
         "LLM x 推薦",
         "新着 arXiv",
-        "5日前の新着"
+        "6日前の新着"
       ],
       "summary": "Large language models (LLMs) provide a flexible interface for recommendation systems. However, their issued rankings require reliable instance-level uncertainty monitoring. In this scenario, comparing uncertainty...",
       "requestUrl": "https://github.com/rabbit-313/paper-read/issues/new?title=Generate+translation+and+slides+for+2611.33036&body=%23%23+Paper+generation+request%0A%0A-+Paper+ID%3A+2611.33036%0A-+Title%3A+Towards+Realistic+Evaluation+of+Uncertainty+Quantification+for+LLM-Based+Recommender+Systems%0A-+URL%3A+http%3A%2F%2Farxiv.org%2Fabs%2F2611.33036v1%0A-+Source%3A+arXiv%0A%0A%23%23+Outputs%0A%0A-+%5Bx%5D+Japanese+translation+HTML%2FMarkdown%0A-+%5Bx%5D+Ochiai-format+summary+slides%0A%0A%23%23+Notes%0A%0ACreated+from+the+Paper+Read+recommendation+page.&labels=paper-generate"
@@ -225,10 +167,73 @@
         "ランキング",
         "LLM x 推薦",
         "新着 arXiv",
-        "5日前の新着"
+        "6日前の新着"
       ],
       "summary": "Multimodal large language models (MLLMs) are transforming recommender systems into content-aware decision systems. In these systems, multimodal compression and cross-modal fusion are often viewed as robustness-...",
       "requestUrl": "https://github.com/rabbit-313/paper-read/issues/new?title=Generate+translation+and+slides+for+2611.32780&body=%23%23+Paper+generation+request%0A%0A-+Paper+ID%3A+2611.32780%0A-+Title%3A+C3H%3A+Compression-to-Consensus+Criteria+Hijacking+in+Multimodal+LLM+Recommender+Systems%0A-+URL%3A+http%3A%2F%2Farxiv.org%2Fabs%2F2611.32780v2%0A-+Source%3A+arXiv%0A%0A%23%23+Outputs%0A%0A-+%5Bx%5D+Japanese+translation+HTML%2FMarkdown%0A-+%5Bx%5D+Ochiai-format+summary+slides%0A%0A%23%23+Notes%0A%0ACreated+from+the+Paper+Read+recommendation+page.&labels=paper-generate"
+    },
+    {
+      "id": "2611.34407",
+      "title": "Agentic Waterfall: An Intent-Driven Information Discovery Framework for Reclaiming User Control in the Attention Economy",
+      "url": "http://arxiv.org/abs/2611.34407v2",
+      "source": "arXiv",
+      "published": "2026-11-25",
+      "authors": [
+        "Yige Luo",
+        "Shining Zhang",
+        "Jikun Liu",
+        "Hongjiao Qiang",
+        "Ran Guan"
+      ],
+      "venue": "",
+      "citationCount": null,
+      "influentialCitationCount": null,
+      "discussionCount": null,
+      "score": 62.0,
+      "reasons": [
+        "推薦システム",
+        "ランキング",
+        "検索・ retrieval",
+        "新着 arXiv",
+        "5日前の新着"
+      ],
+      "summary": "We formalize Agentic Waterfall Feed, a new problem of personalized information discovery in which users actively direct recommendations and the system adapts to evolving needs inferred from both explicit requests and...",
+      "requestUrl": "https://github.com/rabbit-313/paper-read/issues/new?title=Generate+translation+and+slides+for+2611.34407&body=%23%23+Paper+generation+request%0A%0A-+Paper+ID%3A+2611.34407%0A-+Title%3A+Agentic+Waterfall%3A+An+Intent-Driven+Information+Discovery+Framework+for+Reclaiming+User+Control+in+the+Attention+Economy%0A-+URL%3A+http%3A%2F%2Farxiv.org%2Fabs%2F2611.34407v2%0A-+Source%3A+arXiv%0A%0A%23%23+Outputs%0A%0A-+%5Bx%5D+Japanese+translation+HTML%2FMarkdown%0A-+%5Bx%5D+Ochiai-format+summary+slides%0A%0A%23%23+Notes%0A%0ACreated+from+the+Paper+Read+recommendation+page.&labels=paper-generate"
+    },
+    {
+      "id": "2611.32590",
+      "title": "LazUnirec: Unifying Retrieval and Ranking in Multi-scenario Industrial Recommendation",
+      "url": "http://arxiv.org/abs/2611.32590v1",
+      "source": "arXiv",
+      "published": "2026-11-24",
+      "authors": [
+        "Xiaodong Li",
+        "Junfeng Zhang",
+        "Shichao Nie",
+        "Ziyue Guo",
+        "Yiming Liu",
+        "Xinxin Xu",
+        "Xurong Li",
+        "Jinyuan Dang",
+        "Zhanming Ou",
+        "Jianan Yan",
+        "Tao Luo",
+        "Xiaoyi Zeng"
+      ],
+      "venue": "",
+      "citationCount": null,
+      "influentialCitationCount": null,
+      "discussionCount": null,
+      "score": 62.0,
+      "reasons": [
+        "推薦システム",
+        "ランキング",
+        "検索・ retrieval",
+        "新着 arXiv",
+        "6日前の新着"
+      ],
+      "summary": "Modern industrial recommendation systems typically divide retrieval and ranking into two separate cascaded stages, leading to inconsistent optimization objectives, redundant encoding of user sequences, and a waste of...",
+      "requestUrl": "https://github.com/rabbit-313/paper-read/issues/new?title=Generate+translation+and+slides+for+2611.32590&body=%23%23+Paper+generation+request%0A%0A-+Paper+ID%3A+2611.32590%0A-+Title%3A+LazUnirec%3A+Unifying+Retrieval+and+Ranking+in+Multi-scenario+Industrial+Recommendation%0A-+URL%3A+http%3A%2F%2Farxiv.org%2Fabs%2F2611.32590v1%0A-+Source%3A+arXiv%0A%0A%23%23+Outputs%0A%0A-+%5Bx%5D+Japanese+translation+HTML%2FMarkdown%0A-+%5Bx%5D+Ochiai-format+summary+slides%0A%0A%23%23+Notes%0A%0ACreated+from+the+Paper+Read+recommendation+page.&labels=paper-generate"
     }
   ]
 }
