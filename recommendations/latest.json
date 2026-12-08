@@ -1,8 +1,37 @@
 {
-  "date": "2026-12-07",
-  "generatedAt": "2026-12-07T03:02:03.512090+00:00",
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T07:25:53.267731+00:00",
   "focus": "Recommender systems, recommendation, retrieval, ranking, and related ML/DL papers",
   "items": [
+    {
+      "id": "2612.09496",
+      "title": "ADEPT: Adaptive Dual-Path Evolution with Per-User Tuning for Graph-Based Recommendation",
+      "url": "http://arxiv.org/abs/2612.09496v1",
+      "source": "arXiv",
+      "published": "2026-12-06",
+      "authors": [
+        "Xiaolong Luo",
+        "Bo Liu",
+        "Zihao Huang",
+        "Shichao Zhang",
+        "Jingqi Ye",
+        "Fujun Han"
+      ],
+      "venue": "",
+      "citationCount": null,
+      "influentialCitationCount": null,
+      "discussionCount": null,
+      "score": 70.0,
+      "reasons": [
+        "推薦システム",
+        "協調フィルタリング",
+        "グラフ推薦",
+        "LLM x 推薦",
+        "新着 arXiv"
+      ],
+      "summary": "Graph-based recommendation has become a fundamental paradigm of modern recommender systems with broad real-world applications. To improve recommendation capability, previous works have mainly focused on enriching user...",
+      "requestUrl": "https://github.com/rabbit-313/paper-read/issues/new?title=Generate+translation+and+slides+for+2612.09496&body=%23%23+Paper+generation+request%0A%0A-+Paper+ID%3A+2612.09496%0A-+Title%3A+ADEPT%3A+Adaptive+Dual-Path+Evolution+with+Per-User+Tuning+for+Graph-Based+Recommendation%0A-+URL%3A+http%3A%2F%2Farxiv.org%2Fabs%2F2612.09496v1%0A-+Source%3A+arXiv%0A%0A%23%23+Outputs%0A%0A-+%5Bx%5D+Japanese+translation+HTML%2FMarkdown%0A-+%5Bx%5D+Ochiai-format+summary+slides%0A%0A%23%23+Notes%0A%0ACreated+from+the+Paper+Read+recommendation+page.&labels=paper-generate"
+    },
     {
       "id": "2612.03849",
       "title": "Improving Sequential Recommendation through Reinforced Serendipitous Guidance from LLMs",
@@ -118,6 +147,34 @@
       "requestUrl": "https://github.com/rabbit-313/paper-read/issues/new?title=Generate+translation+and+slides+for+2611.40294&body=%23%23+Paper+generation+request%0A%0A-+Paper+ID%3A+2611.40294%0A-+Title%3A+ANTIDOTE%3A+A+Defense+Harness+for+Retrieval+Diversification+and+Evidence+Consolidation+in+Agentic+Recommender+Systems%0A-+URL%3A+http%3A%2F%2Farxiv.org%2Fabs%2F2611.40294v1%0A-+Source%3A+arXiv%0A%0A%23%23+Outputs%0A%0A-+%5Bx%5D+Japanese+translation+HTML%2FMarkdown%0A-+%5Bx%5D+Ochiai-format+summary+slides%0A%0A%23%23+Notes%0A%0ACreated+from+the+Paper+Read+recommendation+page.&labels=paper-generate"
     },
     {
+      "id": "2612.09108",
+      "title": "Revisiting Graph Collaborative Filtering: A Propagator-Conditioned Optimization Perspective",
+      "url": "http://arxiv.org/abs/2612.09108v1",
+      "source": "arXiv",
+      "published": "2026-12-05",
+      "authors": [
+        "Lingfeng Liu",
+        "Hongyu Gu",
+        "Ying Sun",
+        "Shijin Wang",
+        "Chao Wang"
+      ],
+      "venue": "",
+      "citationCount": null,
+      "influentialCitationCount": null,
+      "discussionCount": null,
+      "score": 70.0,
+      "reasons": [
+        "推薦システム",
+        "ランキング",
+        "協調フィルタリング",
+        "グラフ推薦",
+        "新着 arXiv"
+      ],
+      "summary": "Fixed graph propagation is widely used in graph collaborative filtering, yet its role is primarily understood from a representation-shaping perspective. We investigate a complementary optimization-conditioning...",
+      "requestUrl": "https://github.com/rabbit-313/paper-read/issues/new?title=Generate+translation+and+slides+for+2612.09108&body=%23%23+Paper+generation+request%0A%0A-+Paper+ID%3A+2612.09108%0A-+Title%3A+Revisiting+Graph+Collaborative+Filtering%3A+A+Propagator-Conditioned+Optimization+Perspective%0A-+URL%3A+http%3A%2F%2Farxiv.org%2Fabs%2F2612.09108v1%0A-+Source%3A+arXiv%0A%0A%23%23+Outputs%0A%0A-+%5Bx%5D+Japanese+translation+HTML%2FMarkdown%0A-+%5Bx%5D+Ochiai-format+summary+slides%0A%0A%23%23+Notes%0A%0ACreated+from+the+Paper+Read+recommendation+page.&labels=paper-generate"
+    },
+    {
       "id": "2612.06652",
       "title": "E4EL: CRF-Based Efficient Zero-Shot End-to-End Framework for E-Commerce Entity Linking",
       "url": "http://arxiv.org/abs/2612.06652v1",
@@ -165,7 +222,7 @@
         "グラフ推薦",
         "LLM x 推薦",
         "新着 arXiv",
-        "4日前の新着"
+        "5日前の新着"
       ],
       "summary": "Large language models (LLMs) are increasingly used to generate synthetic user profiles that become training edges for recommender systems, yet the preference claims in these profiles are rarely checked against the...",
       "requestUrl": "https://github.com/rabbit-313/paper-read/issues/new?title=Generate+translation+and+slides+for+2612.05834&body=%23%23+Paper+generation+request%0A%0A-+Paper+ID%3A+2612.05834%0A-+Title%3A+HAFAR%3A+Hallucination-Aware+Filtering+and+Augmentation+Refinement+for+LLM-Augmented+Recommender+Systems%0A-+URL%3A+http%3A%2F%2Farxiv.org%2Fabs%2F2612.05834v1%0A-+Source%3A+arXiv%0A%0A%23%23+Outputs%0A%0A-+%5Bx%5D+Japanese+translation+HTML%2FMarkdown%0A-+%5Bx%5D+Ochiai-format+summary+slides%0A%0A%23%23+Notes%0A%0ACreated+from+the+Paper+Read+recommendation+page.&labels=paper-generate"
@@ -192,72 +249,10 @@
         "グラフ推薦",
         "LLM x 推薦",
         "新着 arXiv",
-        "4日前の新着"
+        "5日前の新着"
       ],
       "summary": "Long-running LLM agent systems reuse the same specialized subagents again and again, so a supervisor's trust in each of them is state that carries forward. Yet when a recommendation is rejected, the supervisor usually...",
       "requestUrl": "https://github.com/rabbit-313/paper-read/issues/new?title=Generate+translation+and+slides+for+2612.04824&body=%23%23+Paper+generation+request%0A%0A-+Paper+ID%3A+2612.04824%0A-+Title%3A+Causal+Claim-to-Trust+Graph%3A+Calibrating+Long-Horizon+Trust+from+Claim-Level+Failure+Provenance%0A-+URL%3A+http%3A%2F%2Farxiv.org%2Fabs%2F2612.04824v1%0A-+Source%3A+arXiv%0A%0A%23%23+Outputs%0A%0A-+%5Bx%5D+Japanese+translation+HTML%2FMarkdown%0A-+%5Bx%5D+Ochiai-format+summary+slides%0A%0A%23%23+Notes%0A%0ACreated+from+the+Paper+Read+recommendation+page.&labels=paper-generate"
-    },
-    {
-      "id": "2612.01134",
-      "title": "Agent-R: Making More Evidence Matter in Agentic Multi-Path Recommendation",
-      "url": "http://arxiv.org/abs/2612.01134v1",
-      "source": "arXiv",
-      "published": "2026-12-01",
-      "authors": [
-        "Wei Yang",
-        "Zihan Lin",
-        "Zhishan Jiang",
-        "Yiqun Chen",
-        "Yu Xia",
-        "Rui Zhong",
-        "Jiaxin Mao",
-        "Cheng Chen",
-        "Huan Ren"
-      ],
-      "venue": "",
-      "citationCount": null,
-      "influentialCitationCount": null,
-      "discussionCount": null,
-      "score": 62.0,
-      "reasons": [
-        "推薦システム",
-        "ランキング",
-        "LLM x 推薦",
-        "新着 arXiv",
-        "6日前の新着"
-      ],
-      "summary": "Modern recommender systems leverage heterogeneous recommendation pathways to capture different aspects of user preferences, while large language models (LLMs) offer new opportunities for contextual understanding and...",
-      "requestUrl": "https://github.com/rabbit-313/paper-read/issues/new?title=Generate+translation+and+slides+for+2612.01134&body=%23%23+Paper+generation+request%0A%0A-+Paper+ID%3A+2612.01134%0A-+Title%3A+Agent-R%3A+Making+More+Evidence+Matter+in+Agentic+Multi-Path+Recommendation%0A-+URL%3A+http%3A%2F%2Farxiv.org%2Fabs%2F2612.01134v1%0A-+Source%3A+arXiv%0A%0A%23%23+Outputs%0A%0A-+%5Bx%5D+Japanese+translation+HTML%2FMarkdown%0A-+%5Bx%5D+Ochiai-format+summary+slides%0A%0A%23%23+Notes%0A%0ACreated+from+the+Paper+Read+recommendation+page.&labels=paper-generate"
-    },
-    {
-      "id": "2612.04447",
-      "title": "Efficient Business-Controllable Autoregressive Re-ranking for Industrial Recommendation",
-      "url": "http://arxiv.org/abs/2612.04447v1",
-      "source": "arXiv",
-      "published": "2026-12-02",
-      "authors": [
-        "Lele Chang",
-        "Chongwu Ruan",
-        "Kailun Zheng",
-        "Weiwei Zhang",
-        "Mingchen Cai",
-        "Jian Dong",
-        "Guanxing Zhang"
-      ],
-      "venue": "",
-      "citationCount": null,
-      "influentialCitationCount": null,
-      "discussionCount": null,
-      "score": 62.0,
-      "reasons": [
-        "推薦システム",
-        "ランキング",
-        "グラフ推薦",
-        "新着 arXiv",
-        "5日前の新着"
-      ],
-      "summary": "Generative re-ranking conditions each decision on previously selected items, enabling context-aware list modeling. Industrial deployment faces two barriers: business controls require explicit candidate-level scores,...",
-      "requestUrl": "https://github.com/rabbit-313/paper-read/issues/new?title=Generate+translation+and+slides+for+2612.04447&body=%23%23+Paper+generation+request%0A%0A-+Paper+ID%3A+2612.04447%0A-+Title%3A+Efficient+Business-Controllable+Autoregressive+Re-ranking+for+Industrial+Recommendation%0A-+URL%3A+http%3A%2F%2Farxiv.org%2Fabs%2F2612.04447v1%0A-+Source%3A+arXiv%0A%0A%23%23+Outputs%0A%0A-+%5Bx%5D+Japanese+translation+HTML%2FMarkdown%0A-+%5Bx%5D+Ochiai-format+summary+slides%0A%0A%23%23+Notes%0A%0ACreated+from+the+Paper+Read+recommendation+page.&labels=paper-generate"
     }
   ]
 }
