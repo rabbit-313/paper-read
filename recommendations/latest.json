@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-09",
-  "generatedAt": "2026-12-09T06:29:04.805820+00:00",
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T10:11:04.919070+00:00",
   "focus": "Recommender systems, recommendation, retrieval, ranking, and related ML/DL papers",
   "items": [
     {
@@ -112,6 +112,62 @@
       "requestUrl": "https://github.com/rabbit-313/paper-read/issues/new?title=Generate+translation+and+slides+for+2612.03359&body=%23%23+Paper+generation+request%0A%0A-+Paper+ID%3A+2612.03359%0A-+Title%3A+RLEF%3A+Reinforcement+Learning+from+Ecosystem+Feedback+for+LLM-Powered+Industrial+Retrieval%0A-+URL%3A+http%3A%2F%2Farxiv.org%2Fabs%2F2612.03359v1%0A-+Source%3A+arXiv%0A%0A%23%23+Outputs%0A%0A-+%5Bx%5D+Japanese+translation+HTML%2FMarkdown%0A-+%5Bx%5D+Ochiai-format+summary+slides%0A%0A%23%23+Notes%0A%0ACreated+from+the+Paper+Read+recommendation+page.&labels=paper-generate"
     },
     {
+      "id": "2612.14742",
+      "title": "GRIPS: Evidence-grounded RAG for Sustainable Public Procurement",
+      "url": "http://arxiv.org/abs/2612.14742v1",
+      "source": "arXiv",
+      "published": "2026-12-09",
+      "authors": [
+        "Yingqiang Gao",
+        "Niklas Schmidt",
+        "Luca Rolshoven",
+        "Veton Matoshi",
+        "Jeremy Austin Jan",
+        "Matthias Stürmer",
+        "Gerold Schneider",
+        "Tilia Ellendorff"
+      ],
+      "venue": "",
+      "citationCount": null,
+      "influentialCitationCount": null,
+      "discussionCount": null,
+      "score": 70.0,
+      "reasons": [
+        "推薦システム",
+        "ランキング",
+        "検索・ retrieval",
+        "LLM x 推薦",
+        "新着 arXiv"
+      ],
+      "summary": "Sustainable public procurement requires evidence-based sustainability criteria, yet drafting them remains manual, time-consuming, and difficult to standardize across groups of goods and services. We present GRIPS...",
+      "requestUrl": "https://github.com/rabbit-313/paper-read/issues/new?title=Generate+translation+and+slides+for+2612.14742&body=%23%23+Paper+generation+request%0A%0A-+Paper+ID%3A+2612.14742%0A-+Title%3A+GRIPS%3A+Evidence-grounded+RAG+for+Sustainable+Public+Procurement%0A-+URL%3A+http%3A%2F%2Farxiv.org%2Fabs%2F2612.14742v1%0A-+Source%3A+arXiv%0A%0A%23%23+Outputs%0A%0A-+%5Bx%5D+Japanese+translation+HTML%2FMarkdown%0A-+%5Bx%5D+Ochiai-format+summary+slides%0A%0A%23%23+Notes%0A%0ACreated+from+the+Paper+Read+recommendation+page.&labels=paper-generate"
+    },
+    {
+      "id": "2612.13931",
+      "title": "A Text-Attentive GCN for Scholarly Paper Recommendation on the AMiner Citation Network",
+      "url": "http://arxiv.org/abs/2612.13931v1",
+      "source": "arXiv",
+      "published": "2026-12-08",
+      "authors": [
+        "Naman Chawla",
+        "Rachna Jain"
+      ],
+      "venue": "",
+      "citationCount": null,
+      "influentialCitationCount": null,
+      "discussionCount": null,
+      "score": 70.0,
+      "reasons": [
+        "推薦システム",
+        "ランキング",
+        "検索・ retrieval",
+        "グラフ推薦",
+        "新着 arXiv"
+      ],
+      "summary": "Researchers struggle to find relevant papers in a fast-growing literature. Text and relational signals are common inputs to paper recommenders, and we describe a pipeline that combines both. Papers form a graph whose...",
+      "requestUrl": "https://github.com/rabbit-313/paper-read/issues/new?title=Generate+translation+and+slides+for+2612.13931&body=%23%23+Paper+generation+request%0A%0A-+Paper+ID%3A+2612.13931%0A-+Title%3A+A+Text-Attentive+GCN+for+Scholarly+Paper+Recommendation+on+the+AMiner+Citation+Network%0A-+URL%3A+http%3A%2F%2Farxiv.org%2Fabs%2F2612.13931v1%0A-+Source%3A+arXiv%0A%0A%23%23+Outputs%0A%0A-+%5Bx%5D+Japanese+translation+HTML%2FMarkdown%0A-+%5Bx%5D+Ochiai-format+summary+slides%0A%0A%23%23+Notes%0A%0ACreated+from+the+Paper+Read+recommendation+page.&labels=paper-generate"
+    },
+    {
       "id": "2612.12286",
       "title": "ChemVD: Constructing Open-world Reaction Variable Spaces via Hierarchical Contrastive Alignment",
       "url": "http://arxiv.org/abs/2612.12286v1",
@@ -139,34 +195,6 @@
       ],
       "summary": "Reaction condition recommendation should construct compact, high-value variable subspaces from expanding candidate sets for more efficient experimental search. However, existing methods trained to recover historical...",
       "requestUrl": "https://github.com/rabbit-313/paper-read/issues/new?title=Generate+translation+and+slides+for+2612.12286&body=%23%23+Paper+generation+request%0A%0A-+Paper+ID%3A+2612.12286%0A-+Title%3A+ChemVD%3A+Constructing+Open-world+Reaction+Variable+Spaces+via+Hierarchical+Contrastive+Alignment%0A-+URL%3A+http%3A%2F%2Farxiv.org%2Fabs%2F2612.12286v1%0A-+Source%3A+arXiv%0A%0A%23%23+Outputs%0A%0A-+%5Bx%5D+Japanese+translation+HTML%2FMarkdown%0A-+%5Bx%5D+Ochiai-format+summary+slides%0A%0A%23%23+Notes%0A%0ACreated+from+the+Paper+Read+recommendation+page.&labels=paper-generate"
-    },
-    {
-      "id": "2612.09108",
-      "title": "Revisiting Graph Collaborative Filtering: A Propagator-Conditioned Optimization Perspective",
-      "url": "http://arxiv.org/abs/2612.09108v1",
-      "source": "arXiv",
-      "published": "2026-12-05",
-      "authors": [
-        "Lingfeng Liu",
-        "Hongyu Gu",
-        "Ying Sun",
-        "Shijin Wang",
-        "Chao Wang"
-      ],
-      "venue": "",
-      "citationCount": null,
-      "influentialCitationCount": null,
-      "discussionCount": null,
-      "score": 70.0,
-      "reasons": [
-        "推薦システム",
-        "ランキング",
-        "協調フィルタリング",
-        "グラフ推薦",
-        "新着 arXiv"
-      ],
-      "summary": "Fixed graph propagation is widely used in graph collaborative filtering, yet its role is primarily understood from a representation-shaping perspective. We investigate a complementary optimization-conditioning...",
-      "requestUrl": "https://github.com/rabbit-313/paper-read/issues/new?title=Generate+translation+and+slides+for+2612.09108&body=%23%23+Paper+generation+request%0A%0A-+Paper+ID%3A+2612.09108%0A-+Title%3A+Revisiting+Graph+Collaborative+Filtering%3A+A+Propagator-Conditioned+Optimization+Perspective%0A-+URL%3A+http%3A%2F%2Farxiv.org%2Fabs%2F2612.09108v1%0A-+Source%3A+arXiv%0A%0A%23%23+Outputs%0A%0A-+%5Bx%5D+Japanese+translation+HTML%2FMarkdown%0A-+%5Bx%5D+Ochiai-format+summary+slides%0A%0A%23%23+Notes%0A%0ACreated+from+the+Paper+Read+recommendation+page.&labels=paper-generate"
     },
     {
       "id": "2612.06652",
@@ -216,37 +244,10 @@
         "グラフ推薦",
         "LLM x 推薦",
         "新着 arXiv",
-        "6日前の新着"
+        "7日前の新着"
       ],
       "summary": "Large language models (LLMs) are increasingly used to generate synthetic user profiles that become training edges for recommender systems, yet the preference claims in these profiles are rarely checked against the...",
       "requestUrl": "https://github.com/rabbit-313/paper-read/issues/new?title=Generate+translation+and+slides+for+2612.05834&body=%23%23+Paper+generation+request%0A%0A-+Paper+ID%3A+2612.05834%0A-+Title%3A+HAFAR%3A+Hallucination-Aware+Filtering+and+Augmentation+Refinement+for+LLM-Augmented+Recommender+Systems%0A-+URL%3A+http%3A%2F%2Farxiv.org%2Fabs%2F2612.05834v1%0A-+Source%3A+arXiv%0A%0A%23%23+Outputs%0A%0A-+%5Bx%5D+Japanese+translation+HTML%2FMarkdown%0A-+%5Bx%5D+Ochiai-format+summary+slides%0A%0A%23%23+Notes%0A%0ACreated+from+the+Paper+Read+recommendation+page.&labels=paper-generate"
-    },
-    {
-      "id": "2612.04824",
-      "title": "Causal Claim-to-Trust Graph: Calibrating Long-Horizon Trust from Claim-Level Failure Provenance",
-      "url": "http://arxiv.org/abs/2612.04824v1",
-      "source": "arXiv",
-      "published": "2026-12-03",
-      "authors": [
-        "Anand Ramaswamy Jayshree",
-        "Ritvij Sharma",
-        "Ekansh Agrawal",
-        "Shanduojiao Jiang"
-      ],
-      "venue": "",
-      "citationCount": null,
-      "influentialCitationCount": null,
-      "discussionCount": null,
-      "score": 62.0,
-      "reasons": [
-        "推薦システム",
-        "グラフ推薦",
-        "LLM x 推薦",
-        "新着 arXiv",
-        "6日前の新着"
-      ],
-      "summary": "Long-running LLM agent systems reuse the same specialized subagents again and again, so a supervisor's trust in each of them is state that carries forward. Yet when a recommendation is rejected, the supervisor usually...",
-      "requestUrl": "https://github.com/rabbit-313/paper-read/issues/new?title=Generate+translation+and+slides+for+2612.04824&body=%23%23+Paper+generation+request%0A%0A-+Paper+ID%3A+2612.04824%0A-+Title%3A+Causal+Claim-to-Trust+Graph%3A+Calibrating+Long-Horizon+Trust+from+Claim-Level+Failure+Provenance%0A-+URL%3A+http%3A%2F%2Farxiv.org%2Fabs%2F2612.04824v1%0A-+Source%3A+arXiv%0A%0A%23%23+Outputs%0A%0A-+%5Bx%5D+Japanese+translation+HTML%2FMarkdown%0A-+%5Bx%5D+Ochiai-format+summary+slides%0A%0A%23%23+Notes%0A%0ACreated+from+the+Paper+Read+recommendation+page.&labels=paper-generate"
     }
   ]
 }
