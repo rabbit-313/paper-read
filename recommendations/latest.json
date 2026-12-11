@@ -1,8 +1,33 @@
 {
-  "date": "2026-12-10",
-  "generatedAt": "2026-12-10T10:11:04.919070+00:00",
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T11:24:52.290772+00:00",
   "focus": "Recommender systems, recommendation, retrieval, ranking, and related ML/DL papers",
   "items": [
+    {
+      "id": "2612.16576",
+      "title": "Open-Ended Autonomous Model Research for Recommendation Systems",
+      "url": "http://arxiv.org/abs/2612.16576v1",
+      "source": "arXiv",
+      "published": "2026-12-10",
+      "authors": [
+        "Ziqi Chen",
+        "Mohamed Hammad"
+      ],
+      "venue": "",
+      "citationCount": null,
+      "influentialCitationCount": null,
+      "discussionCount": null,
+      "score": 70.0,
+      "reasons": [
+        "推薦システム",
+        "検索・ retrieval",
+        "グラフ推薦",
+        "LLM x 推薦",
+        "新着 arXiv"
+      ],
+      "summary": "We present RECTHRY (Recommendation Three-tier Hypothesis-driven Research system), an autonomous agent for open-ended model development in recommender systems. Most LLM research agents are driven by scalar search...",
+      "requestUrl": "https://github.com/rabbit-313/paper-read/issues/new?title=Generate+translation+and+slides+for+2612.16576&body=%23%23+Paper+generation+request%0A%0A-+Paper+ID%3A+2612.16576%0A-+Title%3A+Open-Ended+Autonomous+Model+Research+for+Recommendation+Systems%0A-+URL%3A+http%3A%2F%2Farxiv.org%2Fabs%2F2612.16576v1%0A-+Source%3A+arXiv%0A%0A%23%23+Outputs%0A%0A-+%5Bx%5D+Japanese+translation+HTML%2FMarkdown%0A-+%5Bx%5D+Ochiai-format+summary+slides%0A%0A%23%23+Notes%0A%0ACreated+from+the+Paper+Read+recommendation+page.&labels=paper-generate"
+    },
     {
       "id": "2612.09496",
       "title": "ADEPT: Adaptive Dual-Path Evolution with Per-User Tuning for Graph-Based Recommendation",
@@ -31,85 +56,6 @@
       ],
       "summary": "Graph-based recommendation has become a fundamental paradigm of modern recommender systems with broad real-world applications. To improve recommendation capability, previous works have mainly focused on enriching user...",
       "requestUrl": "https://github.com/rabbit-313/paper-read/issues/new?title=Generate+translation+and+slides+for+2612.09496&body=%23%23+Paper+generation+request%0A%0A-+Paper+ID%3A+2612.09496%0A-+Title%3A+ADEPT%3A+Adaptive+Dual-Path+Evolution+with+Per-User+Tuning+for+Graph-Based+Recommendation%0A-+URL%3A+http%3A%2F%2Farxiv.org%2Fabs%2F2612.09496v1%0A-+Source%3A+arXiv%0A%0A%23%23+Outputs%0A%0A-+%5Bx%5D+Japanese+translation+HTML%2FMarkdown%0A-+%5Bx%5D+Ochiai-format+summary+slides%0A%0A%23%23+Notes%0A%0ACreated+from+the+Paper+Read+recommendation+page.&labels=paper-generate"
-    },
-    {
-      "id": "2612.03849",
-      "title": "Improving Sequential Recommendation through Reinforced Serendipitous Guidance from LLMs",
-      "url": "http://arxiv.org/abs/2612.03849v1",
-      "source": "arXiv",
-      "published": "2026-12-02",
-      "authors": [
-        "Hongxi Cui",
-        "Yijia Sun",
-        "Xuri Ge",
-        "Jiyuan Yang",
-        "Shiguang Wu",
-        "Zhumin Chen",
-        "Qiang Luo",
-        "Yiyu Wang",
-        "Ruiming Tang",
-        "Han Li",
-        "Xin Xin"
-      ],
-      "venue": "",
-      "citationCount": null,
-      "influentialCitationCount": null,
-      "discussionCount": null,
-      "score": 70.0,
-      "reasons": [
-        "推薦システム",
-        "協調フィルタリング",
-        "LLM x 推薦",
-        "強化学習",
-        "新着 arXiv"
-      ],
-      "summary": "Serendipity recommendation aims to introduce unexpected yet interesting items to broaden user interests, mitigating filter bubbles and improving long-term system profits. While recent studies have explored Large...",
-      "requestUrl": "https://github.com/rabbit-313/paper-read/issues/new?title=Generate+translation+and+slides+for+2612.03849&body=%23%23+Paper+generation+request%0A%0A-+Paper+ID%3A+2612.03849%0A-+Title%3A+Improving+Sequential+Recommendation+through+Reinforced+Serendipitous+Guidance+from+LLMs%0A-+URL%3A+http%3A%2F%2Farxiv.org%2Fabs%2F2612.03849v1%0A-+Source%3A+arXiv%0A%0A%23%23+Outputs%0A%0A-+%5Bx%5D+Japanese+translation+HTML%2FMarkdown%0A-+%5Bx%5D+Ochiai-format+summary+slides%0A%0A%23%23+Notes%0A%0ACreated+from+the+Paper+Read+recommendation+page.&labels=paper-generate"
-    },
-    {
-      "id": "2612.03359",
-      "title": "RLEF: Reinforcement Learning from Ecosystem Feedback for LLM-Powered Industrial Retrieval",
-      "url": "http://arxiv.org/abs/2612.03359v1",
-      "source": "arXiv",
-      "published": "2026-12-02",
-      "authors": [
-        "Ziwei Guan",
-        "Shivani Modi",
-        "Buyun Zhang",
-        "Liang Luo",
-        "Zhengyu Zhang",
-        "Jingjing Zhang",
-        "Tongyi Tang",
-        "Maksym Omelchenko",
-        "Abhinandan Kelgere Ramesh",
-        "Hongnan Wang",
-        "Wenqian Ye",
-        "Junlan Lu",
-        "Yang Cao",
-        "Pan Chen",
-        "Xinyue Zhu",
-        "Xiao Liu",
-        "Li Li",
-        "Liquan Huang",
-        "Aidong Zhang",
-        "Wenlin Chen",
-        "Qin Huang",
-        "Ellie Dingqiao Wen"
-      ],
-      "venue": "",
-      "citationCount": null,
-      "influentialCitationCount": null,
-      "discussionCount": null,
-      "score": 70.0,
-      "reasons": [
-        "推薦システム",
-        "検索・ retrieval",
-        "LLM x 推薦",
-        "強化学習",
-        "新着 arXiv"
-      ],
-      "summary": "Industrial recommendation systems increasingly use LLM-generated content as input, but the generators are still trained primarily with language-level objectives that ignore the retrieval outcomes their content...",
-      "requestUrl": "https://github.com/rabbit-313/paper-read/issues/new?title=Generate+translation+and+slides+for+2612.03359&body=%23%23+Paper+generation+request%0A%0A-+Paper+ID%3A+2612.03359%0A-+Title%3A+RLEF%3A+Reinforcement+Learning+from+Ecosystem+Feedback+for+LLM-Powered+Industrial+Retrieval%0A-+URL%3A+http%3A%2F%2Farxiv.org%2Fabs%2F2612.03359v1%0A-+Source%3A+arXiv%0A%0A%23%23+Outputs%0A%0A-+%5Bx%5D+Japanese+translation+HTML%2FMarkdown%0A-+%5Bx%5D+Ochiai-format+summary+slides%0A%0A%23%23+Notes%0A%0ACreated+from+the+Paper+Read+recommendation+page.&labels=paper-generate"
     },
     {
       "id": "2612.14742",
@@ -168,35 +114,6 @@
       "requestUrl": "https://github.com/rabbit-313/paper-read/issues/new?title=Generate+translation+and+slides+for+2612.13931&body=%23%23+Paper+generation+request%0A%0A-+Paper+ID%3A+2612.13931%0A-+Title%3A+A+Text-Attentive+GCN+for+Scholarly+Paper+Recommendation+on+the+AMiner+Citation+Network%0A-+URL%3A+http%3A%2F%2Farxiv.org%2Fabs%2F2612.13931v1%0A-+Source%3A+arXiv%0A%0A%23%23+Outputs%0A%0A-+%5Bx%5D+Japanese+translation+HTML%2FMarkdown%0A-+%5Bx%5D+Ochiai-format+summary+slides%0A%0A%23%23+Notes%0A%0ACreated+from+the+Paper+Read+recommendation+page.&labels=paper-generate"
     },
     {
-      "id": "2612.12286",
-      "title": "ChemVD: Constructing Open-world Reaction Variable Spaces via Hierarchical Contrastive Alignment",
-      "url": "http://arxiv.org/abs/2612.12286v1",
-      "source": "arXiv",
-      "published": "2026-12-08",
-      "authors": [
-        "Pengxinag Cai",
-        "Longhan Zhang",
-        "Zihao Ye",
-        "T. Y. Tsui",
-        "Shuzhou Sun",
-        "Zhehong Ai"
-      ],
-      "venue": "",
-      "citationCount": null,
-      "influentialCitationCount": null,
-      "discussionCount": null,
-      "score": 70.0,
-      "reasons": [
-        "推薦システム",
-        "ランキング",
-        "検索・ retrieval",
-        "LLM x 推薦",
-        "新着 arXiv"
-      ],
-      "summary": "Reaction condition recommendation should construct compact, high-value variable subspaces from expanding candidate sets for more efficient experimental search. However, existing methods trained to recover historical...",
-      "requestUrl": "https://github.com/rabbit-313/paper-read/issues/new?title=Generate+translation+and+slides+for+2612.12286&body=%23%23+Paper+generation+request%0A%0A-+Paper+ID%3A+2612.12286%0A-+Title%3A+ChemVD%3A+Constructing+Open-world+Reaction+Variable+Spaces+via+Hierarchical+Contrastive+Alignment%0A-+URL%3A+http%3A%2F%2Farxiv.org%2Fabs%2F2612.12286v1%0A-+Source%3A+arXiv%0A%0A%23%23+Outputs%0A%0A-+%5Bx%5D+Japanese+translation+HTML%2FMarkdown%0A-+%5Bx%5D+Ochiai-format+summary+slides%0A%0A%23%23+Notes%0A%0ACreated+from+the+Paper+Read+recommendation+page.&labels=paper-generate"
-    },
-    {
       "id": "2612.06652",
       "title": "E4EL: CRF-Based Efficient Zero-Shot End-to-End Framework for E-Commerce Entity Linking",
       "url": "http://arxiv.org/abs/2612.06652v1",
@@ -244,10 +161,62 @@
         "グラフ推薦",
         "LLM x 推薦",
         "新着 arXiv",
-        "7日前の新着"
+        "8日前の新着"
       ],
       "summary": "Large language models (LLMs) are increasingly used to generate synthetic user profiles that become training edges for recommender systems, yet the preference claims in these profiles are rarely checked against the...",
       "requestUrl": "https://github.com/rabbit-313/paper-read/issues/new?title=Generate+translation+and+slides+for+2612.05834&body=%23%23+Paper+generation+request%0A%0A-+Paper+ID%3A+2612.05834%0A-+Title%3A+HAFAR%3A+Hallucination-Aware+Filtering+and+Augmentation+Refinement+for+LLM-Augmented+Recommender+Systems%0A-+URL%3A+http%3A%2F%2Farxiv.org%2Fabs%2F2612.05834v1%0A-+Source%3A+arXiv%0A%0A%23%23+Outputs%0A%0A-+%5Bx%5D+Japanese+translation+HTML%2FMarkdown%0A-+%5Bx%5D+Ochiai-format+summary+slides%0A%0A%23%23+Notes%0A%0ACreated+from+the+Paper+Read+recommendation+page.&labels=paper-generate"
+    },
+    {
+      "id": "2612.04824",
+      "title": "Causal Claim-to-Trust Graph: Calibrating Long-Horizon Trust from Claim-Level Failure Provenance",
+      "url": "http://arxiv.org/abs/2612.04824v1",
+      "source": "arXiv",
+      "published": "2026-12-03",
+      "authors": [
+        "Anand Ramaswamy Jayshree",
+        "Ritvij Sharma",
+        "Ekansh Agrawal",
+        "Shanduojiao Jiang"
+      ],
+      "venue": "",
+      "citationCount": null,
+      "influentialCitationCount": null,
+      "discussionCount": null,
+      "score": 62.0,
+      "reasons": [
+        "推薦システム",
+        "グラフ推薦",
+        "LLM x 推薦",
+        "新着 arXiv",
+        "8日前の新着"
+      ],
+      "summary": "Long-running LLM agent systems reuse the same specialized subagents again and again, so a supervisor's trust in each of them is state that carries forward. Yet when a recommendation is rejected, the supervisor usually...",
+      "requestUrl": "https://github.com/rabbit-313/paper-read/issues/new?title=Generate+translation+and+slides+for+2612.04824&body=%23%23+Paper+generation+request%0A%0A-+Paper+ID%3A+2612.04824%0A-+Title%3A+Causal+Claim-to-Trust+Graph%3A+Calibrating+Long-Horizon+Trust+from+Claim-Level+Failure+Provenance%0A-+URL%3A+http%3A%2F%2Farxiv.org%2Fabs%2F2612.04824v1%0A-+Source%3A+arXiv%0A%0A%23%23+Outputs%0A%0A-+%5Bx%5D+Japanese+translation+HTML%2FMarkdown%0A-+%5Bx%5D+Ochiai-format+summary+slides%0A%0A%23%23+Notes%0A%0ACreated+from+the+Paper+Read+recommendation+page.&labels=paper-generate"
+    },
+    {
+      "id": "2612.16568",
+      "title": "Beyond Asset Recurrence: Transition-Specific Evaluation for Signed Next-Basket Recommendation",
+      "url": "http://arxiv.org/abs/2612.16568v1",
+      "source": "arXiv",
+      "published": "2026-12-10",
+      "authors": [
+        "Ji-Yuan Lo",
+        "Chung-Chi Chen"
+      ],
+      "venue": "",
+      "citationCount": null,
+      "influentialCitationCount": null,
+      "discussionCount": null,
+      "score": 62.0,
+      "reasons": [
+        "推薦システム",
+        "ランキング",
+        "検索・ retrieval",
+        "新着 arXiv",
+        "1日前の新着"
+      ],
+      "summary": "An item can recur while its associated action changes. Standard next-basket evaluation does not reveal whether a system retrieves such transitions or merely repeats predictable actions on familiar items. We study this...",
+      "requestUrl": "https://github.com/rabbit-313/paper-read/issues/new?title=Generate+translation+and+slides+for+2612.16568&body=%23%23+Paper+generation+request%0A%0A-+Paper+ID%3A+2612.16568%0A-+Title%3A+Beyond+Asset+Recurrence%3A+Transition-Specific+Evaluation+for+Signed+Next-Basket+Recommendation%0A-+URL%3A+http%3A%2F%2Farxiv.org%2Fabs%2F2612.16568v1%0A-+Source%3A+arXiv%0A%0A%23%23+Outputs%0A%0A-+%5Bx%5D+Japanese+translation+HTML%2FMarkdown%0A-+%5Bx%5D+Ochiai-format+summary+slides%0A%0A%23%23+Notes%0A%0ACreated+from+the+Paper+Read+recommendation+page.&labels=paper-generate"
     }
   ]
 }
