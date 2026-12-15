@@ -1,8 +1,33 @@
 {
-  "date": "2026-12-14",
-  "generatedAt": "2026-12-14T09:52:06.131181+00:00",
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T15:56:21.413678+00:00",
   "focus": "Recommender systems, recommendation, retrieval, ranking, and related ML/DL papers",
   "items": [
+    {
+      "id": "2612.22469",
+      "title": "QuERA: LLM-Augmented Selective Noise Detection for Cost-Aware Knowledge Graph Quality Assurance",
+      "url": "http://arxiv.org/abs/2612.22469v1",
+      "source": "arXiv",
+      "published": "2026-12-14",
+      "authors": [
+        "Haji Gul",
+        "Piotr Koniusz"
+      ],
+      "venue": "",
+      "citationCount": null,
+      "influentialCitationCount": null,
+      "discussionCount": null,
+      "score": 70.0,
+      "reasons": [
+        "推薦システム",
+        "検索・ retrieval",
+        "グラフ推薦",
+        "LLM x 推薦",
+        "新着 arXiv"
+      ],
+      "summary": "Knowledge graphs (KGs) support many applications, such as question answering, recommendation systems, and retrieval-augmented generation. However, they often contain semantic noise, which refers to incorrect but...",
+      "requestUrl": "https://github.com/rabbit-313/paper-read/issues/new?title=Generate+translation+and+slides+for+2612.22469&body=%23%23+Paper+generation+request%0A%0A-+Paper+ID%3A+2612.22469%0A-+Title%3A+QuERA%3A+LLM-Augmented+Selective+Noise+Detection+for+Cost-Aware+Knowledge+Graph+Quality+Assurance%0A-+URL%3A+http%3A%2F%2Farxiv.org%2Fabs%2F2612.22469v1%0A-+Source%3A+arXiv%0A%0A%23%23+Outputs%0A%0A-+%5Bx%5D+Japanese+translation+HTML%2FMarkdown%0A-+%5Bx%5D+Ochiai-format+summary+slides%0A%0A%23%23+Notes%0A%0ACreated+from+the+Paper+Read+recommendation+page.&labels=paper-generate"
+    },
     {
       "id": "2612.16576",
       "title": "Open-Ended Autonomous Model Research for Recommendation Systems",
@@ -27,35 +52,6 @@
       ],
       "summary": "We present RECTHRY (Recommendation Three-tier Hypothesis-driven Research system), an autonomous agent for open-ended model development in recommender systems. Most LLM research agents are driven by scalar search...",
       "requestUrl": "https://github.com/rabbit-313/paper-read/issues/new?title=Generate+translation+and+slides+for+2612.16576&body=%23%23+Paper+generation+request%0A%0A-+Paper+ID%3A+2612.16576%0A-+Title%3A+Open-Ended+Autonomous+Model+Research+for+Recommendation+Systems%0A-+URL%3A+http%3A%2F%2Farxiv.org%2Fabs%2F2612.16576v1%0A-+Source%3A+arXiv%0A%0A%23%23+Outputs%0A%0A-+%5Bx%5D+Japanese+translation+HTML%2FMarkdown%0A-+%5Bx%5D+Ochiai-format+summary+slides%0A%0A%23%23+Notes%0A%0ACreated+from+the+Paper+Read+recommendation+page.&labels=paper-generate"
-    },
-    {
-      "id": "2612.09496",
-      "title": "ADEPT: Adaptive Dual-Path Evolution with Per-User Tuning for Graph-Based Recommendation",
-      "url": "http://arxiv.org/abs/2612.09496v1",
-      "source": "arXiv",
-      "published": "2026-12-06",
-      "authors": [
-        "Xiaolong Luo",
-        "Bo Liu",
-        "Zihao Huang",
-        "Shichao Zhang",
-        "Jingqi Ye",
-        "Fujun Han"
-      ],
-      "venue": "",
-      "citationCount": null,
-      "influentialCitationCount": null,
-      "discussionCount": null,
-      "score": 70.0,
-      "reasons": [
-        "推薦システム",
-        "協調フィルタリング",
-        "グラフ推薦",
-        "LLM x 推薦",
-        "新着 arXiv"
-      ],
-      "summary": "Graph-based recommendation has become a fundamental paradigm of modern recommender systems with broad real-world applications. To improve recommendation capability, previous works have mainly focused on enriching user...",
-      "requestUrl": "https://github.com/rabbit-313/paper-read/issues/new?title=Generate+translation+and+slides+for+2612.09496&body=%23%23+Paper+generation+request%0A%0A-+Paper+ID%3A+2612.09496%0A-+Title%3A+ADEPT%3A+Adaptive+Dual-Path+Evolution+with+Per-User+Tuning+for+Graph-Based+Recommendation%0A-+URL%3A+http%3A%2F%2Farxiv.org%2Fabs%2F2612.09496v1%0A-+Source%3A+arXiv%0A%0A%23%23+Outputs%0A%0A-+%5Bx%5D+Japanese+translation+HTML%2FMarkdown%0A-+%5Bx%5D+Ochiai-format+summary+slides%0A%0A%23%23+Notes%0A%0ACreated+from+the+Paper+Read+recommendation+page.&labels=paper-generate"
     },
     {
       "id": "2612.14742",
@@ -89,67 +85,13 @@
       "requestUrl": "https://github.com/rabbit-313/paper-read/issues/new?title=Generate+translation+and+slides+for+2612.14742&body=%23%23+Paper+generation+request%0A%0A-+Paper+ID%3A+2612.14742%0A-+Title%3A+GRIPS%3A+Evidence-grounded+RAG+for+Sustainable+Public+Procurement%0A-+URL%3A+http%3A%2F%2Farxiv.org%2Fabs%2F2612.14742v1%0A-+Source%3A+arXiv%0A%0A%23%23+Outputs%0A%0A-+%5Bx%5D+Japanese+translation+HTML%2FMarkdown%0A-+%5Bx%5D+Ochiai-format+summary+slides%0A%0A%23%23+Notes%0A%0ACreated+from+the+Paper+Read+recommendation+page.&labels=paper-generate"
     },
     {
-      "id": "2612.13931",
-      "title": "A Text-Attentive GCN for Scholarly Paper Recommendation on the AMiner Citation Network",
-      "url": "http://arxiv.org/abs/2612.13931v1",
+      "id": "2612.19841",
+      "title": "Lim-PO: Replacing Reinforcement Learning with Fine-Tuning for Generative Recommendation",
+      "url": "http://arxiv.org/abs/2612.19841v1",
       "source": "arXiv",
-      "published": "2026-12-08",
+      "published": "2026-12-12",
       "authors": [
-        "Naman Chawla",
-        "Rachna Jain"
-      ],
-      "venue": "",
-      "citationCount": null,
-      "influentialCitationCount": null,
-      "discussionCount": null,
-      "score": 70.0,
-      "reasons": [
-        "推薦システム",
-        "ランキング",
-        "検索・ retrieval",
-        "グラフ推薦",
-        "新着 arXiv"
-      ],
-      "summary": "Researchers struggle to find relevant papers in a fast-growing literature. Text and relational signals are common inputs to paper recommenders, and we describe a pipeline that combines both. Papers form a graph whose...",
-      "requestUrl": "https://github.com/rabbit-313/paper-read/issues/new?title=Generate+translation+and+slides+for+2612.13931&body=%23%23+Paper+generation+request%0A%0A-+Paper+ID%3A+2612.13931%0A-+Title%3A+A+Text-Attentive+GCN+for+Scholarly+Paper+Recommendation+on+the+AMiner+Citation+Network%0A-+URL%3A+http%3A%2F%2Farxiv.org%2Fabs%2F2612.13931v1%0A-+Source%3A+arXiv%0A%0A%23%23+Outputs%0A%0A-+%5Bx%5D+Japanese+translation+HTML%2FMarkdown%0A-+%5Bx%5D+Ochiai-format+summary+slides%0A%0A%23%23+Notes%0A%0ACreated+from+the+Paper+Read+recommendation+page.&labels=paper-generate"
-    },
-    {
-      "id": "2612.06652",
-      "title": "E4EL: CRF-Based Efficient Zero-Shot End-to-End Framework for E-Commerce Entity Linking",
-      "url": "http://arxiv.org/abs/2612.06652v1",
-      "source": "arXiv",
-      "published": "2026-12-04",
-      "authors": [
-        "Hsiao-Ying Lu",
-        "Zeyu Wang",
-        "Zhejun Shen",
-        "Petar Ristoski"
-      ],
-      "venue": "",
-      "citationCount": null,
-      "influentialCitationCount": null,
-      "discussionCount": null,
-      "score": 70.0,
-      "reasons": [
-        "推薦システム",
-        "ランキング",
-        "検索・ retrieval",
-        "グラフ推薦",
-        "新着 arXiv"
-      ],
-      "summary": "Entity linking is a critical component of query understanding in e-commerce search. For a given user query, entity linking approaches ground mentions to catalog or Knowledge Graph entities, which are used in...",
-      "requestUrl": "https://github.com/rabbit-313/paper-read/issues/new?title=Generate+translation+and+slides+for+2612.06652&body=%23%23+Paper+generation+request%0A%0A-+Paper+ID%3A+2612.06652%0A-+Title%3A+E4EL%3A+CRF-Based+Efficient+Zero-Shot+End-to-End+Framework+for+E-Commerce+Entity+Linking%0A-+URL%3A+http%3A%2F%2Farxiv.org%2Fabs%2F2612.06652v1%0A-+Source%3A+arXiv%0A%0A%23%23+Outputs%0A%0A-+%5Bx%5D+Japanese+translation+HTML%2FMarkdown%0A-+%5Bx%5D+Ochiai-format+summary+slides%0A%0A%23%23+Notes%0A%0ACreated+from+the+Paper+Read+recommendation+page.&labels=paper-generate"
-    },
-    {
-      "id": "2612.05834",
-      "title": "HAFAR: Hallucination-Aware Filtering and Augmentation Refinement for LLM-Augmented Recommender Systems",
-      "url": "http://arxiv.org/abs/2612.05834v1",
-      "source": "arXiv",
-      "published": "2026-12-03",
-      "authors": [
-        "Faisal Baber",
-        "Dmitry I. Ignatov",
-        "Majid Sohrabi"
+        "Ziyun Huang"
       ],
       "venue": "",
       "citationCount": null,
@@ -158,13 +100,13 @@
       "score": 62.0,
       "reasons": [
         "推薦システム",
-        "グラフ推薦",
-        "LLM x 推薦",
+        "ランキング",
+        "強化学習",
         "新着 arXiv",
-        "11日前の新着"
+        "3日前の新着"
       ],
-      "summary": "Large language models (LLMs) are increasingly used to generate synthetic user profiles that become training edges for recommender systems, yet the preference claims in these profiles are rarely checked against the...",
-      "requestUrl": "https://github.com/rabbit-313/paper-read/issues/new?title=Generate+translation+and+slides+for+2612.05834&body=%23%23+Paper+generation+request%0A%0A-+Paper+ID%3A+2612.05834%0A-+Title%3A+HAFAR%3A+Hallucination-Aware+Filtering+and+Augmentation+Refinement+for+LLM-Augmented+Recommender+Systems%0A-+URL%3A+http%3A%2F%2Farxiv.org%2Fabs%2F2612.05834v1%0A-+Source%3A+arXiv%0A%0A%23%23+Outputs%0A%0A-+%5Bx%5D+Japanese+translation+HTML%2FMarkdown%0A-+%5Bx%5D+Ochiai-format+summary+slides%0A%0A%23%23+Notes%0A%0ACreated+from+the+Paper+Read+recommendation+page.&labels=paper-generate"
+      "summary": "Generative recommendation has become an important direction in recommender systems. During reinforcement learning (RL) alignment of end-to-end generative recommenders, however, low signal-to-noise ratios and sparse...",
+      "requestUrl": "https://github.com/rabbit-313/paper-read/issues/new?title=Generate+translation+and+slides+for+2612.19841&body=%23%23+Paper+generation+request%0A%0A-+Paper+ID%3A+2612.19841%0A-+Title%3A+Lim-PO%3A+Replacing+Reinforcement+Learning+with+Fine-Tuning+for+Generative+Recommendation%0A-+URL%3A+http%3A%2F%2Farxiv.org%2Fabs%2F2612.19841v1%0A-+Source%3A+arXiv%0A%0A%23%23+Outputs%0A%0A-+%5Bx%5D+Japanese+translation+HTML%2FMarkdown%0A-+%5Bx%5D+Ochiai-format+summary+slides%0A%0A%23%23+Notes%0A%0ACreated+from+the+Paper+Read+recommendation+page.&labels=paper-generate"
     },
     {
       "id": "2612.16568",
@@ -186,7 +128,7 @@
         "ランキング",
         "検索・ retrieval",
         "新着 arXiv",
-        "4日前の新着"
+        "5日前の新着"
       ],
       "summary": "An item can recur while its associated action changes. Standard next-basket evaluation does not reveal whether a system retrieves such transitions or merely repeats predictable actions on familiar items. We study this...",
       "requestUrl": "https://github.com/rabbit-313/paper-read/issues/new?title=Generate+translation+and+slides+for+2612.16568&body=%23%23+Paper+generation+request%0A%0A-+Paper+ID%3A+2612.16568%0A-+Title%3A+Beyond+Asset+Recurrence%3A+Transition-Specific+Evaluation+for+Signed+Next-Basket+Recommendation%0A-+URL%3A+http%3A%2F%2Farxiv.org%2Fabs%2F2612.16568v1%0A-+Source%3A+arXiv%0A%0A%23%23+Outputs%0A%0A-+%5Bx%5D+Japanese+translation+HTML%2FMarkdown%0A-+%5Bx%5D+Ochiai-format+summary+slides%0A%0A%23%23+Notes%0A%0ACreated+from+the+Paper+Read+recommendation+page.&labels=paper-generate"
@@ -213,10 +155,67 @@
         "ランキング",
         "強化学習",
         "新着 arXiv",
-        "4日前の新着"
+        "5日前の新着"
       ],
       "summary": "Recommendation systems shape our online experience by filtering vast item spaces based on our preferences. However, these systems can inadvertently manifest societal biases, especially as user item interactions evolve...",
       "requestUrl": "https://github.com/rabbit-313/paper-read/issues/new?title=Generate+translation+and+slides+for+2612.16045&body=%23%23+Paper+generation+request%0A%0A-+Paper+ID%3A+2612.16045%0A-+Title%3A+How+to+Train+Your+Recommender%3A+Ensuring+Long-term+Fairness%0A-+URL%3A+http%3A%2F%2Farxiv.org%2Fabs%2F2612.16045v1%0A-+Source%3A+arXiv%0A%0A%23%23+Outputs%0A%0A-+%5Bx%5D+Japanese+translation+HTML%2FMarkdown%0A-+%5Bx%5D+Ochiai-format+summary+slides%0A%0A%23%23+Notes%0A%0ACreated+from+the+Paper+Read+recommendation+page.&labels=paper-generate"
+    },
+    {
+      "id": "2612.15929",
+      "title": "From Stable Semantics to Fine-grained Signals: Hierarchical Semantic Residual Learning for Scalable, Robust and Predictable Recommendation",
+      "url": "http://arxiv.org/abs/2612.15929v1",
+      "source": "arXiv",
+      "published": "2026-12-10",
+      "authors": [
+        "Yue Zhang",
+        "Jingyi Guan",
+        "Fei Jia",
+        "Hangjun Xu",
+        "Yucheng Liu",
+        "Vinodh Kumar Sunkara",
+        "Parsa Saadatpanah",
+        "Vijay Pappu"
+      ],
+      "venue": "",
+      "citationCount": null,
+      "influentialCitationCount": null,
+      "discussionCount": null,
+      "score": 62.0,
+      "reasons": [
+        "推薦システム",
+        "ランキング",
+        "検索・ retrieval",
+        "新着 arXiv",
+        "5日前の新着"
+      ],
+      "summary": "Industrial-scale recommendation systems commonly employ multi-stage ranking architectures, progressing from coarse retrieval to fine-grained scoring. However, as the candidate corpus expands, driven by automated...",
+      "requestUrl": "https://github.com/rabbit-313/paper-read/issues/new?title=Generate+translation+and+slides+for+2612.15929&body=%23%23+Paper+generation+request%0A%0A-+Paper+ID%3A+2612.15929%0A-+Title%3A+From+Stable+Semantics+to+Fine-grained+Signals%3A+Hierarchical+Semantic+Residual+Learning+for+Scalable%2C+Robust+and+Predictable+Recommendation%0A-+URL%3A+http%3A%2F%2Farxiv.org%2Fabs%2F2612.15929v1%0A-+Source%3A+arXiv%0A%0A%23%23+Outputs%0A%0A-+%5Bx%5D+Japanese+translation+HTML%2FMarkdown%0A-+%5Bx%5D+Ochiai-format+summary+slides%0A%0A%23%23+Notes%0A%0ACreated+from+the+Paper+Read+recommendation+page.&labels=paper-generate"
+    },
+    {
+      "id": "2612.15128",
+      "title": "Learning-Free Attribute Hypergraphs for Relational Retrieval",
+      "url": "http://arxiv.org/abs/2612.15128v1",
+      "source": "arXiv",
+      "published": "2026-12-09",
+      "authors": [
+        "Tsuyoshi Yamashita",
+        "Andrew Shin",
+        "Kunitake Kaneko"
+      ],
+      "venue": "",
+      "citationCount": null,
+      "influentialCitationCount": null,
+      "discussionCount": null,
+      "score": 62.0,
+      "reasons": [
+        "推薦システム",
+        "検索・ retrieval",
+        "グラフ推薦",
+        "新着 arXiv",
+        "6日前の新着"
+      ],
+      "summary": "Graph neural networks (GNNs) are the default for relational retrieval, such as prior-art search and recommendation, but they need labeled training data and retraining whenever the data change. We study a learning-free...",
+      "requestUrl": "https://github.com/rabbit-313/paper-read/issues/new?title=Generate+translation+and+slides+for+2612.15128&body=%23%23+Paper+generation+request%0A%0A-+Paper+ID%3A+2612.15128%0A-+Title%3A+Learning-Free+Attribute+Hypergraphs+for+Relational+Retrieval%0A-+URL%3A+http%3A%2F%2Farxiv.org%2Fabs%2F2612.15128v1%0A-+Source%3A+arXiv%0A%0A%23%23+Outputs%0A%0A-+%5Bx%5D+Japanese+translation+HTML%2FMarkdown%0A-+%5Bx%5D+Ochiai-format+summary+slides%0A%0A%23%23+Notes%0A%0ACreated+from+the+Paper+Read+recommendation+page.&labels=paper-generate"
     }
   ]
 }
