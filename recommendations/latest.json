@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-17",
-  "generatedAt": "2026-12-17T02:05:28.683508+00:00",
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T01:15:28.205702+00:00",
   "focus": "Recommender systems, recommendation, retrieval, ranking, and related ML/DL papers",
   "items": [
     {
@@ -27,6 +27,170 @@
       ],
       "summary": "Knowledge graphs (KGs) support many applications, such as question answering, recommendation systems, and retrieval-augmented generation. However, they often contain semantic noise, which refers to incorrect but...",
       "requestUrl": "https://github.com/rabbit-313/paper-read/issues/new?title=Generate+translation+and+slides+for+2612.22469&body=%23%23+Paper+generation+request%0A%0A-+Paper+ID%3A+2612.22469%0A-+Title%3A+QuERA%3A+LLM-Augmented+Selective+Noise+Detection+for+Cost-Aware+Knowledge+Graph+Quality+Assurance%0A-+URL%3A+http%3A%2F%2Farxiv.org%2Fabs%2F2612.22469v1%0A-+Source%3A+arXiv%0A%0A%23%23+Outputs%0A%0A-+%5Bx%5D+Japanese+translation+HTML%2FMarkdown%0A-+%5Bx%5D+Ochiai-format+summary+slides%0A%0A%23%23+Notes%0A%0ACreated+from+the+Paper+Read+recommendation+page.&labels=paper-generate"
+    },
+    {
+      "id": "2612.14742",
+      "title": "GRIPS: Evidence-grounded RAG for Sustainable Public Procurement",
+      "url": "http://arxiv.org/abs/2612.14742v1",
+      "source": "arXiv",
+      "published": "2026-12-09",
+      "authors": [
+        "Yingqiang Gao",
+        "Niklas Schmidt",
+        "Luca Rolshoven",
+        "Veton Matoshi",
+        "Jeremy Austin Jan",
+        "Matthias Stürmer",
+        "Gerold Schneider",
+        "Tilia Ellendorff"
+      ],
+      "venue": "",
+      "citationCount": null,
+      "influentialCitationCount": null,
+      "discussionCount": null,
+      "score": 70.0,
+      "reasons": [
+        "推薦システム",
+        "ランキング",
+        "検索・ retrieval",
+        "LLM x 推薦",
+        "新着 arXiv"
+      ],
+      "summary": "Sustainable public procurement requires evidence-based sustainability criteria, yet drafting them remains manual, time-consuming, and difficult to standardize across groups of goods and services. We present GRIPS...",
+      "requestUrl": "https://github.com/rabbit-313/paper-read/issues/new?title=Generate+translation+and+slides+for+2612.14742&body=%23%23+Paper+generation+request%0A%0A-+Paper+ID%3A+2612.14742%0A-+Title%3A+GRIPS%3A+Evidence-grounded+RAG+for+Sustainable+Public+Procurement%0A-+URL%3A+http%3A%2F%2Farxiv.org%2Fabs%2F2612.14742v1%0A-+Source%3A+arXiv%0A%0A%23%23+Outputs%0A%0A-+%5Bx%5D+Japanese+translation+HTML%2FMarkdown%0A-+%5Bx%5D+Ochiai-format+summary+slides%0A%0A%23%23+Notes%0A%0ACreated+from+the+Paper+Read+recommendation+page.&labels=paper-generate"
+    },
+    {
+      "id": "2612.19841",
+      "title": "Lim-PO: Replacing Reinforcement Learning with Fine-Tuning for Generative Recommendation",
+      "url": "http://arxiv.org/abs/2612.19841v1",
+      "source": "arXiv",
+      "published": "2026-12-12",
+      "authors": [
+        "Ziyun Huang"
+      ],
+      "venue": "",
+      "citationCount": null,
+      "influentialCitationCount": null,
+      "discussionCount": null,
+      "score": 62.0,
+      "reasons": [
+        "推薦システム",
+        "ランキング",
+        "強化学習",
+        "新着 arXiv",
+        "6日前の新着"
+      ],
+      "summary": "Generative recommendation has become an important direction in recommender systems. During reinforcement learning (RL) alignment of end-to-end generative recommenders, however, low signal-to-noise ratios and sparse...",
+      "requestUrl": "https://github.com/rabbit-313/paper-read/issues/new?title=Generate+translation+and+slides+for+2612.19841&body=%23%23+Paper+generation+request%0A%0A-+Paper+ID%3A+2612.19841%0A-+Title%3A+Lim-PO%3A+Replacing+Reinforcement+Learning+with+Fine-Tuning+for+Generative+Recommendation%0A-+URL%3A+http%3A%2F%2Farxiv.org%2Fabs%2F2612.19841v1%0A-+Source%3A+arXiv%0A%0A%23%23+Outputs%0A%0A-+%5Bx%5D+Japanese+translation+HTML%2FMarkdown%0A-+%5Bx%5D+Ochiai-format+summary+slides%0A%0A%23%23+Notes%0A%0ACreated+from+the+Paper+Read+recommendation+page.&labels=paper-generate"
+    },
+    {
+      "id": "2612.16568",
+      "title": "Beyond Asset Recurrence: Transition-Specific Evaluation for Signed Next-Basket Recommendation",
+      "url": "http://arxiv.org/abs/2612.16568v1",
+      "source": "arXiv",
+      "published": "2026-12-10",
+      "authors": [
+        "Ji-Yuan Lo",
+        "Chung-Chi Chen"
+      ],
+      "venue": "",
+      "citationCount": null,
+      "influentialCitationCount": null,
+      "discussionCount": null,
+      "score": 62.0,
+      "reasons": [
+        "推薦システム",
+        "ランキング",
+        "検索・ retrieval",
+        "新着 arXiv",
+        "8日前の新着"
+      ],
+      "summary": "An item can recur while its associated action changes. Standard next-basket evaluation does not reveal whether a system retrieves such transitions or merely repeats predictable actions on familiar items. We study this...",
+      "requestUrl": "https://github.com/rabbit-313/paper-read/issues/new?title=Generate+translation+and+slides+for+2612.16568&body=%23%23+Paper+generation+request%0A%0A-+Paper+ID%3A+2612.16568%0A-+Title%3A+Beyond+Asset+Recurrence%3A+Transition-Specific+Evaluation+for+Signed+Next-Basket+Recommendation%0A-+URL%3A+http%3A%2F%2Farxiv.org%2Fabs%2F2612.16568v1%0A-+Source%3A+arXiv%0A%0A%23%23+Outputs%0A%0A-+%5Bx%5D+Japanese+translation+HTML%2FMarkdown%0A-+%5Bx%5D+Ochiai-format+summary+slides%0A%0A%23%23+Notes%0A%0ACreated+from+the+Paper+Read+recommendation+page.&labels=paper-generate"
+    },
+    {
+      "id": "2612.16045",
+      "title": "How to Train Your Recommender: Ensuring Long-term Fairness",
+      "url": "http://arxiv.org/abs/2612.16045v1",
+      "source": "arXiv",
+      "published": "2026-12-10",
+      "authors": [
+        "Tahsin Alamgir Kheya",
+        "Thommen George Karimpanal",
+        "Mohamed Reda Bouadjenek",
+        "Sunil Aryal"
+      ],
+      "venue": "",
+      "citationCount": null,
+      "influentialCitationCount": null,
+      "discussionCount": null,
+      "score": 62.0,
+      "reasons": [
+        "推薦システム",
+        "ランキング",
+        "強化学習",
+        "新着 arXiv",
+        "8日前の新着"
+      ],
+      "summary": "Recommendation systems shape our online experience by filtering vast item spaces based on our preferences. However, these systems can inadvertently manifest societal biases, especially as user item interactions evolve...",
+      "requestUrl": "https://github.com/rabbit-313/paper-read/issues/new?title=Generate+translation+and+slides+for+2612.16045&body=%23%23+Paper+generation+request%0A%0A-+Paper+ID%3A+2612.16045%0A-+Title%3A+How+to+Train+Your+Recommender%3A+Ensuring+Long-term+Fairness%0A-+URL%3A+http%3A%2F%2Farxiv.org%2Fabs%2F2612.16045v1%0A-+Source%3A+arXiv%0A%0A%23%23+Outputs%0A%0A-+%5Bx%5D+Japanese+translation+HTML%2FMarkdown%0A-+%5Bx%5D+Ochiai-format+summary+slides%0A%0A%23%23+Notes%0A%0ACreated+from+the+Paper+Read+recommendation+page.&labels=paper-generate"
+    },
+    {
+      "id": "2612.15929",
+      "title": "From Stable Semantics to Fine-grained Signals: Hierarchical Semantic Residual Learning for Scalable, Robust and Predictable Recommendation",
+      "url": "http://arxiv.org/abs/2612.15929v1",
+      "source": "arXiv",
+      "published": "2026-12-10",
+      "authors": [
+        "Yue Zhang",
+        "Jingyi Guan",
+        "Fei Jia",
+        "Hangjun Xu",
+        "Yucheng Liu",
+        "Vinodh Kumar Sunkara",
+        "Parsa Saadatpanah",
+        "Vijay Pappu"
+      ],
+      "venue": "",
+      "citationCount": null,
+      "influentialCitationCount": null,
+      "discussionCount": null,
+      "score": 62.0,
+      "reasons": [
+        "推薦システム",
+        "ランキング",
+        "検索・ retrieval",
+        "新着 arXiv",
+        "8日前の新着"
+      ],
+      "summary": "Industrial-scale recommendation systems commonly employ multi-stage ranking architectures, progressing from coarse retrieval to fine-grained scoring. However, as the candidate corpus expands, driven by automated...",
+      "requestUrl": "https://github.com/rabbit-313/paper-read/issues/new?title=Generate+translation+and+slides+for+2612.15929&body=%23%23+Paper+generation+request%0A%0A-+Paper+ID%3A+2612.15929%0A-+Title%3A+From+Stable+Semantics+to+Fine-grained+Signals%3A+Hierarchical+Semantic+Residual+Learning+for+Scalable%2C+Robust+and+Predictable+Recommendation%0A-+URL%3A+http%3A%2F%2Farxiv.org%2Fabs%2F2612.15929v1%0A-+Source%3A+arXiv%0A%0A%23%23+Outputs%0A%0A-+%5Bx%5D+Japanese+translation+HTML%2FMarkdown%0A-+%5Bx%5D+Ochiai-format+summary+slides%0A%0A%23%23+Notes%0A%0ACreated+from+the+Paper+Read+recommendation+page.&labels=paper-generate"
+    },
+    {
+      "id": "2612.15128",
+      "title": "Learning-Free Attribute Hypergraphs for Relational Retrieval",
+      "url": "http://arxiv.org/abs/2612.15128v1",
+      "source": "arXiv",
+      "published": "2026-12-09",
+      "authors": [
+        "Tsuyoshi Yamashita",
+        "Andrew Shin",
+        "Kunitake Kaneko"
+      ],
+      "venue": "",
+      "citationCount": null,
+      "influentialCitationCount": null,
+      "discussionCount": null,
+      "score": 62.0,
+      "reasons": [
+        "推薦システム",
+        "検索・ retrieval",
+        "グラフ推薦",
+        "新着 arXiv",
+        "9日前の新着"
+      ],
+      "summary": "Graph neural networks (GNNs) are the default for relational retrieval, such as prior-art search and recommendation, but they need labeled training data and retraining whenever the data change. We study a learning-free...",
+      "requestUrl": "https://github.com/rabbit-313/paper-read/issues/new?title=Generate+translation+and+slides+for+2612.15128&body=%23%23+Paper+generation+request%0A%0A-+Paper+ID%3A+2612.15128%0A-+Title%3A+Learning-Free+Attribute+Hypergraphs+for+Relational+Retrieval%0A-+URL%3A+http%3A%2F%2Farxiv.org%2Fabs%2F2612.15128v1%0A-+Source%3A+arXiv%0A%0A%23%23+Outputs%0A%0A-+%5Bx%5D+Japanese+translation+HTML%2FMarkdown%0A-+%5Bx%5D+Ochiai-format+summary+slides%0A%0A%23%23+Notes%0A%0ACreated+from+the+Paper+Read+recommendation+page.&labels=paper-generate"
     },
     {
       "id": "2611.20268",
@@ -56,172 +220,6 @@
       ],
       "summary": "When a storm surge approaches a coastal town, the emergency plan must be put into action quickly using water-level forecasts, flood extent, road access, vulnerable residents and shelters. Bringing this information...",
       "requestUrl": "https://github.com/rabbit-313/paper-read/issues/new?title=Generate+translation+and+slides+for+2611.20268&body=%23%23+Paper+generation+request%0A%0A-+Paper+ID%3A+2611.20268%0A-+Title%3A+GNN-Based+Deep+Reinforcement+Learning+for+Coastal+Emergency+Response+under+Extreme+Water+Levels%0A-+URL%3A+http%3A%2F%2Farxiv.org%2Fabs%2F2611.20268v1%0A-+Source%3A+arXiv%0A%0A%23%23+Outputs%0A%0A-+%5Bx%5D+Japanese+translation+HTML%2FMarkdown%0A-+%5Bx%5D+Ochiai-format+summary+slides%0A%0A%23%23+Notes%0A%0ACreated+from+the+Paper+Read+recommendation+page.&labels=paper-generate"
-    },
-    {
-      "id": "2612.20940",
-      "title": "CRAFT: Correcting Credit Misattribution through Structure-Guided Reallocation for Feature Selection in Recommender Systems",
-      "url": "http://arxiv.org/abs/2612.20940v1",
-      "source": "arXiv",
-      "published": "2026-12-13",
-      "authors": [
-        "Huishi Luo",
-        "Suixin Zhang",
-        "Wei Chen",
-        "Yiqing Wu",
-        "Longrui Chen",
-        "Fuzhen Zhuang",
-        "Hao Geng"
-      ],
-      "venue": "",
-      "citationCount": null,
-      "influentialCitationCount": null,
-      "discussionCount": null,
-      "score": 54.0,
-      "reasons": [
-        "推薦システム",
-        "グラフ推薦",
-        "新着 arXiv",
-        "4日前の新着"
-      ],
-      "summary": "Feature selection is a critical step for optimizing large-scale deep recommendation systems. Most existing methods follow a score-only paradigm that assigns an independent scalar importance score to each feature...",
-      "requestUrl": "https://github.com/rabbit-313/paper-read/issues/new?title=Generate+translation+and+slides+for+2612.20940&body=%23%23+Paper+generation+request%0A%0A-+Paper+ID%3A+2612.20940%0A-+Title%3A+CRAFT%3A+Correcting+Credit+Misattribution+through+Structure-Guided+Reallocation+for+Feature+Selection+in+Recommender+Systems%0A-+URL%3A+http%3A%2F%2Farxiv.org%2Fabs%2F2612.20940v1%0A-+Source%3A+arXiv%0A%0A%23%23+Outputs%0A%0A-+%5Bx%5D+Japanese+translation+HTML%2FMarkdown%0A-+%5Bx%5D+Ochiai-format+summary+slides%0A%0A%23%23+Notes%0A%0ACreated+from+the+Paper+Read+recommendation+page.&labels=paper-generate"
-    },
-    {
-      "id": "2612.04890",
-      "title": "RoBlock: Wide and Deep Scaling of Recommender Systems via Embedding Collapse Mitigation",
-      "url": "http://arxiv.org/abs/2612.04890v1",
-      "source": "arXiv",
-      "published": "2026-12-03",
-      "authors": [
-        "Guoming Li",
-        "Jian Yang",
-        "Junwei Pan",
-        "Shangyu Zhang",
-        "Yi Yang",
-        "Chao Zhou",
-        "Shudong Huang",
-        "Haijie Gu",
-        "Yifei Zhang",
-        "Menglin Yang"
-      ],
-      "venue": "",
-      "citationCount": null,
-      "influentialCitationCount": null,
-      "discussionCount": null,
-      "score": 46.0,
-      "reasons": [
-        "推薦システム",
-        "新着 arXiv",
-        "14日前の新着"
-      ],
-      "summary": "Modern industrial recommender systems rely on scaling model capacity to improve performance, yet their effectiveness is fundamentally limited by embedding rank collapse, where embedding matrices lose representational...",
-      "requestUrl": "https://github.com/rabbit-313/paper-read/issues/new?title=Generate+translation+and+slides+for+2612.04890&body=%23%23+Paper+generation+request%0A%0A-+Paper+ID%3A+2612.04890%0A-+Title%3A+RoBlock%3A+Wide+and+Deep+Scaling+of+Recommender+Systems+via+Embedding+Collapse+Mitigation%0A-+URL%3A+http%3A%2F%2Farxiv.org%2Fabs%2F2612.04890v1%0A-+Source%3A+arXiv%0A%0A%23%23+Outputs%0A%0A-+%5Bx%5D+Japanese+translation+HTML%2FMarkdown%0A-+%5Bx%5D+Ochiai-format+summary+slides%0A%0A%23%23+Notes%0A%0ACreated+from+the+Paper+Read+recommendation+page.&labels=paper-generate"
-    },
-    {
-      "id": "2611.27514",
-      "title": "Deep Cross-Division Network for Product-and-Ratio Feature Interactions in Industrial Ranking",
-      "url": "http://arxiv.org/abs/2611.27514v1",
-      "source": "arXiv",
-      "published": "2026-11-20",
-      "authors": [
-        "Mikhail Trapeznikov",
-        "Sofia Gulevskaia",
-        "Maksim Utushkin",
-        "Aleksandr Poslavsky",
-        "Alexander D'yakonov"
-      ],
-      "venue": "",
-      "citationCount": null,
-      "influentialCitationCount": null,
-      "discussionCount": null,
-      "score": 42.0,
-      "reasons": [
-        "推薦システム",
-        "ランキング",
-        "新着 arXiv",
-        "直近3か月"
-      ],
-      "summary": "Learning effective feature interactions is essential for industrial recommender systems. DCN and DCNv2 efficiently automate polynomial feature crossing. However, their cross layers construct interactions using only...",
-      "requestUrl": "https://github.com/rabbit-313/paper-read/issues/new?title=Generate+translation+and+slides+for+2611.27514&body=%23%23+Paper+generation+request%0A%0A-+Paper+ID%3A+2611.27514%0A-+Title%3A+Deep+Cross-Division+Network+for+Product-and-Ratio+Feature+Interactions+in+Industrial+Ranking%0A-+URL%3A+http%3A%2F%2Farxiv.org%2Fabs%2F2611.27514v1%0A-+Source%3A+arXiv%0A%0A%23%23+Outputs%0A%0A-+%5Bx%5D+Japanese+translation+HTML%2FMarkdown%0A-+%5Bx%5D+Ochiai-format+summary+slides%0A%0A%23%23+Notes%0A%0ACreated+from+the+Paper+Read+recommendation+page.&labels=paper-generate"
-    },
-    {
-      "id": "2611.22607",
-      "title": "DLS: Dual-Logic Graph Neural Networks with Chaos-Fuzzy Residuals for Robust Link Prediction",
-      "url": "http://arxiv.org/abs/2611.22607v1",
-      "source": "arXiv",
-      "published": "2026-11-17",
-      "authors": [
-        "Mohammad Mehdi Keikha",
-        "Abolfazl Nadi"
-      ],
-      "venue": "",
-      "citationCount": null,
-      "influentialCitationCount": null,
-      "discussionCount": null,
-      "score": 42.0,
-      "reasons": [
-        "推薦システム",
-        "グラフ推薦",
-        "新着 arXiv",
-        "直近3か月"
-      ],
-      "summary": "Link prediction is a fundamental task in graph mining, critical for applications ranging from biological interaction discovery to recommender systems. While Message Passing Neural Networks (MPNNs) have achieved state-...",
-      "requestUrl": "https://github.com/rabbit-313/paper-read/issues/new?title=Generate+translation+and+slides+for+2611.22607&body=%23%23+Paper+generation+request%0A%0A-+Paper+ID%3A+2611.22607%0A-+Title%3A+DLS%3A+Dual-Logic+Graph+Neural+Networks+with+Chaos-Fuzzy+Residuals+for+Robust+Link+Prediction%0A-+URL%3A+http%3A%2F%2Farxiv.org%2Fabs%2F2611.22607v1%0A-+Source%3A+arXiv%0A%0A%23%23+Outputs%0A%0A-+%5Bx%5D+Japanese+translation+HTML%2FMarkdown%0A-+%5Bx%5D+Ochiai-format+summary+slides%0A%0A%23%23+Notes%0A%0ACreated+from+the+Paper+Read+recommendation+page.&labels=paper-generate"
-    },
-    {
-      "id": "2612.08068",
-      "title": "Theoretical Grounds for Popularity Bias in Two-Tower Models Trained with Cosine-Based Loss",
-      "url": "http://arxiv.org/abs/2612.08068v1",
-      "source": "arXiv",
-      "published": "2026-11-06",
-      "authors": [
-        "Andrey Atamanyuk"
-      ],
-      "venue": "",
-      "citationCount": null,
-      "influentialCitationCount": null,
-      "discussionCount": null,
-      "score": 42.0,
-      "reasons": [
-        "推薦システム",
-        "検索・ retrieval",
-        "新着 arXiv",
-        "直近3か月"
-      ],
-      "summary": "Two-tower models may exhibit popularity bias: a positive correlation between item frequency and embedding norm inflates dot-product scores for popular items, making magnitude dominate over directional similarity in...",
-      "requestUrl": "https://github.com/rabbit-313/paper-read/issues/new?title=Generate+translation+and+slides+for+2612.08068&body=%23%23+Paper+generation+request%0A%0A-+Paper+ID%3A+2612.08068%0A-+Title%3A+Theoretical+Grounds+for+Popularity+Bias+in+Two-Tower+Models+Trained+with+Cosine-Based+Loss%0A-+URL%3A+http%3A%2F%2Farxiv.org%2Fabs%2F2612.08068v1%0A-+Source%3A+arXiv%0A%0A%23%23+Outputs%0A%0A-+%5Bx%5D+Japanese+translation+HTML%2FMarkdown%0A-+%5Bx%5D+Ochiai-format+summary+slides%0A%0A%23%23+Notes%0A%0ACreated+from+the+Paper+Read+recommendation+page.&labels=paper-generate"
-    },
-    {
-      "id": "2611.08487",
-      "title": "User Embeddings are Superpositions of Interpretable Behavioral Modes",
-      "url": "http://arxiv.org/abs/2611.08487v2",
-      "source": "arXiv",
-      "published": "2026-11-05",
-      "authors": [
-        "Jonathan Kozaczuk",
-        "Zheng Dong",
-        "Noyan Evirgen",
-        "Keivan Majidi",
-        "Eddie K. H. Ng",
-        "Chris Porter",
-        "Qi Zhao",
-        "Jia Geng",
-        "Changmao Li",
-        "Brandon R. Feng"
-      ],
-      "venue": "",
-      "citationCount": null,
-      "influentialCitationCount": null,
-      "discussionCount": null,
-      "score": 42.0,
-      "reasons": [
-        "推薦システム",
-        "検索・ retrieval",
-        "新着 arXiv",
-        "直近3か月"
-      ],
-      "summary": "User embeddings are central components of modern recommendation, personalization, and behavioral modeling systems. Though these embeddings can compactly encode rich behavioral information, they are inherently dense...",
-      "requestUrl": "https://github.com/rabbit-313/paper-read/issues/new?title=Generate+translation+and+slides+for+2611.08487&body=%23%23+Paper+generation+request%0A%0A-+Paper+ID%3A+2611.08487%0A-+Title%3A+User+Embeddings+are+Superpositions+of+Interpretable+Behavioral+Modes%0A-+URL%3A+http%3A%2F%2Farxiv.org%2Fabs%2F2611.08487v2%0A-+Source%3A+arXiv%0A%0A%23%23+Outputs%0A%0A-+%5Bx%5D+Japanese+translation+HTML%2FMarkdown%0A-+%5Bx%5D+Ochiai-format+summary+slides%0A%0A%23%23+Notes%0A%0ACreated+from+the+Paper+Read+recommendation+page.&labels=paper-generate"
     }
   ]
 }
