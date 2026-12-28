@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-27",
-  "generatedAt": "2026-12-27T01:13:35.684572+00:00",
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T01:57:39.686205+00:00",
   "focus": "Recommender systems, recommendation, retrieval, ranking, and related ML/DL papers",
   "items": [
     {
@@ -143,7 +143,7 @@
         "グラフ推薦",
         "LLM x 推薦",
         "新着 arXiv",
-        "5日前の新着"
+        "6日前の新着"
       ],
       "summary": "Agents that recommend under uncertainty, in medical triage, incident response, security operations, produce outputs whose correctness is revealed only when a human resolves the case. We present a three-level...",
       "requestUrl": "https://github.com/rabbit-313/paper-read/issues/new?title=Generate+translation+and+slides+for+2612.38007&body=%23%23+Paper+generation+request%0A%0A-+Paper+ID%3A+2612.38007%0A-+Title%3A+Where+Does+the+Error+Live%3F+A+Three-Level+Framework+for+Evaluating+Multi-Agent+Workflows+in+Production%0A-+URL%3A+http%3A%2F%2Farxiv.org%2Fabs%2F2612.38007v1%0A-+Source%3A+arXiv%0A%0A%23%23+Outputs%0A%0A-+%5Bx%5D+Japanese+translation+HTML%2FMarkdown%0A-+%5Bx%5D+Ochiai-format+summary+slides%0A%0A%23%23+Notes%0A%0ACreated+from+the+Paper+Read+recommendation+page.&labels=paper-generate"
@@ -178,7 +178,7 @@
         "ランキング",
         "LLM x 推薦",
         "新着 arXiv",
-        "5日前の新着"
+        "6日前の新着"
       ],
       "summary": "Large Decision Models such as Jev have drawn wide attention for making choices: given a situation and a question, they return a probability for every allowed answer. This makes them natural rankers for recommender...",
       "requestUrl": "https://github.com/rabbit-313/paper-read/issues/new?title=Generate+translation+and+slides+for+2612.36042&body=%23%23+Paper+generation+request%0A%0A-+Paper+ID%3A+2612.36042%0A-+Title%3A+Large+Decision+Model+and+JEV+as+Recommender+System%3A+A+Diagnostic+Perspective%0A-+URL%3A+http%3A%2F%2Farxiv.org%2Fabs%2F2612.36042v2%0A-+Source%3A+arXiv%0A%0A%23%23+Outputs%0A%0A-+%5Bx%5D+Japanese+translation+HTML%2FMarkdown%0A-+%5Bx%5D+Ochiai-format+summary+slides%0A%0A%23%23+Notes%0A%0ACreated+from+the+Paper+Read+recommendation+page.&labels=paper-generate"
@@ -203,7 +203,7 @@
         "LLM x 推薦",
         "強化学習",
         "新着 arXiv",
-        "9日前の新着"
+        "10日前の新着"
       ],
       "summary": "Alarm-based prescriptive process monitoring techniques augment process-aware information systems with proactive decision support. They raise alarms during ongoing process executions that in turn may trigger process...",
       "requestUrl": "https://github.com/rabbit-313/paper-read/issues/new?title=Generate+translation+and+slides+for+2612.30534&body=%23%23+Paper+generation+request%0A%0A-+Paper+ID%3A+2612.30534%0A-+Title%3A+When+to+KISS+Machine+Learning+Goodbye%3F+An+Experimental+Comparison+of+Alarm-Based+Prescriptive+Process+Monitoring+Techniques%0A-+URL%3A+http%3A%2F%2Farxiv.org%2Fabs%2F2612.30534v1%0A-+Source%3A+arXiv%0A%0A%23%23+Outputs%0A%0A-+%5Bx%5D+Japanese+translation+HTML%2FMarkdown%0A-+%5Bx%5D+Ochiai-format+summary+slides%0A%0A%23%23+Notes%0A%0ACreated+from+the+Paper+Read+recommendation+page.&labels=paper-generate"
@@ -230,7 +230,7 @@
         "ランキング",
         "検索・ retrieval",
         "新着 arXiv",
-        "3日前の新着"
+        "4日前の新着"
       ],
       "summary": "Generative recommendation casts item retrieval as sequence generation, often representing each item as a semantic identifier (SID) composed of discrete codes from learned codebooks. Within each codebook, proximity...",
       "requestUrl": "https://github.com/rabbit-313/paper-read/issues/new?title=Generate+translation+and+slides+for+2612.40566&body=%23%23+Paper+generation+request%0A%0A-+Paper+ID%3A+2612.40566%0A-+Title%3A+Generalizable+Generative+Recommendation+with+Relationship-Aware+Code+Indices%0A-+URL%3A+http%3A%2F%2Farxiv.org%2Fabs%2F2612.40566v1%0A-+Source%3A+arXiv%0A%0A%23%23+Outputs%0A%0A-+%5Bx%5D+Japanese+translation+HTML%2FMarkdown%0A-+%5Bx%5D+Ochiai-format+summary+slides%0A%0A%23%23+Notes%0A%0ACreated+from+the+Paper+Read+recommendation+page.&labels=paper-generate"
