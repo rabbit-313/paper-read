@@ -1,33 +1,8 @@
 {
-  "date": "2026-12-28",
-  "generatedAt": "2026-12-28T01:57:39.686205+00:00",
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T04:08:17.837409+00:00",
   "focus": "Recommender systems, recommendation, retrieval, ranking, and related ML/DL papers",
   "items": [
-    {
-      "id": "2612.22469",
-      "title": "QuERA: LLM-Augmented Selective Noise Detection for Cost-Aware Knowledge Graph Quality Assurance",
-      "url": "http://arxiv.org/abs/2612.22469v1",
-      "source": "arXiv",
-      "published": "2026-12-14",
-      "authors": [
-        "Haji Gul",
-        "Piotr Koniusz"
-      ],
-      "venue": "",
-      "citationCount": null,
-      "influentialCitationCount": null,
-      "discussionCount": null,
-      "score": 70.0,
-      "reasons": [
-        "推薦システム",
-        "検索・ retrieval",
-        "グラフ推薦",
-        "LLM x 推薦",
-        "新着 arXiv"
-      ],
-      "summary": "Knowledge graphs (KGs) support many applications, such as question answering, recommendation systems, and retrieval-augmented generation. However, they often contain semantic noise, which refers to incorrect but...",
-      "requestUrl": "https://github.com/rabbit-313/paper-read/issues/new?title=Generate+translation+and+slides+for+2612.22469&body=%23%23+Paper+generation+request%0A%0A-+Paper+ID%3A+2612.22469%0A-+Title%3A+QuERA%3A+LLM-Augmented+Selective+Noise+Detection+for+Cost-Aware+Knowledge+Graph+Quality+Assurance%0A-+URL%3A+http%3A%2F%2Farxiv.org%2Fabs%2F2612.22469v1%0A-+Source%3A+arXiv%0A%0A%23%23+Outputs%0A%0A-+%5Bx%5D+Japanese+translation+HTML%2FMarkdown%0A-+%5Bx%5D+Ochiai-format+summary+slides%0A%0A%23%23+Notes%0A%0ACreated+from+the+Paper+Read+recommendation+page.&labels=paper-generate"
-    },
     {
       "id": "2612.30146",
       "title": "Fast, Cheap, and Faithful: A Regional Sandbox for Autonomous RecSys Research",
@@ -95,33 +70,31 @@
       "requestUrl": "https://github.com/rabbit-313/paper-read/issues/new?title=Generate+translation+and+slides+for+2612.34367&body=%23%23+Paper+generation+request%0A%0A-+Paper+ID%3A+2612.34367%0A-+Title%3A+DG-HCA%3A+Dual-Granularity+Hierarchical+Credit+Assignment+for+Generative+Recommendation%0A-+URL%3A+http%3A%2F%2Farxiv.org%2Fabs%2F2612.34367v1%0A-+Source%3A+arXiv%0A%0A%23%23+Outputs%0A%0A-+%5Bx%5D+Japanese+translation+HTML%2FMarkdown%0A-+%5Bx%5D+Ochiai-format+summary+slides%0A%0A%23%23+Notes%0A%0ACreated+from+the+Paper+Read+recommendation+page.&labels=paper-generate"
     },
     {
-      "id": "2612.30399",
-      "title": "Degree-Corrected Motif Closure for Graph Contrastive Recommendation",
-      "url": "http://arxiv.org/abs/2612.30399v1",
-      "source": "arXiv",
-      "published": "2026-12-18",
+      "id": "1905.08108",
+      "title": "Neural Graph Collaborative Filtering",
+      "url": "https://arxiv.org/abs/1905.08108",
+      "source": "Semantic Scholar",
+      "published": "2019-05-20",
       "authors": [
-        "Muhammad Naeem",
-        "Jian Yu",
-        "Zardad Khan",
-        "Pola Wang",
-        "Zhizhong Liu",
-        "Guiling Wang"
+        "Xiang Wang",
+        "Xiang-Nan He",
+        "Meng Wang",
+        "Fu-Li Feng",
+        "Tat-Seng Chua"
       ],
-      "venue": "",
-      "citationCount": null,
-      "influentialCitationCount": null,
+      "venue": "Annual International ACM SIGIR Conference on Research and Development in Information Retrieval",
+      "citationCount": 4391,
+      "influentialCitationCount": 666,
       "discussionCount": null,
-      "score": 70.0,
+      "score": 65.0,
       "reasons": [
         "推薦システム",
-        "ランキング",
         "協調フィルタリング",
         "グラフ推薦",
-        "新着 arXiv"
+        "引用数 4391"
       ],
-      "summary": "Graph-based recommender systems achieve reasonable performance by modeling user-item interactions as a bipartite graph and propagating collaborative signals via higher-order neigh borhoods. However, there is remain...",
-      "requestUrl": "https://github.com/rabbit-313/paper-read/issues/new?title=Generate+translation+and+slides+for+2612.30399&body=%23%23+Paper+generation+request%0A%0A-+Paper+ID%3A+2612.30399%0A-+Title%3A+Degree-Corrected+Motif+Closure+for+Graph+Contrastive+Recommendation%0A-+URL%3A+http%3A%2F%2Farxiv.org%2Fabs%2F2612.30399v1%0A-+Source%3A+arXiv%0A%0A%23%23+Outputs%0A%0A-+%5Bx%5D+Japanese+translation+HTML%2FMarkdown%0A-+%5Bx%5D+Ochiai-format+summary+slides%0A%0A%23%23+Notes%0A%0ACreated+from+the+Paper+Read+recommendation+page.&labels=paper-generate"
+      "summary": "Learning vector representations (aka. embeddings) of users and items lies at the core of modern recommender systems. Ranging from early matrix factorization to recently emerged deep learning based methods, existing...",
+      "requestUrl": "https://github.com/rabbit-313/paper-read/issues/new?title=Generate+translation+and+slides+for+1905.08108&body=%23%23+Paper+generation+request%0A%0A-+Paper+ID%3A+1905.08108%0A-+Title%3A+Neural+Graph+Collaborative+Filtering%0A-+URL%3A+https%3A%2F%2Farxiv.org%2Fabs%2F1905.08108%0A-+Source%3A+Semantic+Scholar%0A%0A%23%23+Outputs%0A%0A-+%5Bx%5D+Japanese+translation+HTML%2FMarkdown%0A-+%5Bx%5D+Ochiai-format+summary+slides%0A%0A%23%23+Notes%0A%0ACreated+from+the+Paper+Read+recommendation+page.&labels=paper-generate"
     },
     {
       "id": "2612.38007",
@@ -143,7 +116,7 @@
         "グラフ推薦",
         "LLM x 推薦",
         "新着 arXiv",
-        "6日前の新着"
+        "7日前の新着"
       ],
       "summary": "Agents that recommend under uncertainty, in medical triage, incident response, security operations, produce outputs whose correctness is revealed only when a human resolves the case. We present a three-level...",
       "requestUrl": "https://github.com/rabbit-313/paper-read/issues/new?title=Generate+translation+and+slides+for+2612.38007&body=%23%23+Paper+generation+request%0A%0A-+Paper+ID%3A+2612.38007%0A-+Title%3A+Where+Does+the+Error+Live%3F+A+Three-Level+Framework+for+Evaluating+Multi-Agent+Workflows+in+Production%0A-+URL%3A+http%3A%2F%2Farxiv.org%2Fabs%2F2612.38007v1%0A-+Source%3A+arXiv%0A%0A%23%23+Outputs%0A%0A-+%5Bx%5D+Japanese+translation+HTML%2FMarkdown%0A-+%5Bx%5D+Ochiai-format+summary+slides%0A%0A%23%23+Notes%0A%0ACreated+from+the+Paper+Read+recommendation+page.&labels=paper-generate"
@@ -178,7 +151,7 @@
         "ランキング",
         "LLM x 推薦",
         "新着 arXiv",
-        "6日前の新着"
+        "7日前の新着"
       ],
       "summary": "Large Decision Models such as Jev have drawn wide attention for making choices: given a situation and a question, they return a probability for every allowed answer. This makes them natural rankers for recommender...",
       "requestUrl": "https://github.com/rabbit-313/paper-read/issues/new?title=Generate+translation+and+slides+for+2612.36042&body=%23%23+Paper+generation+request%0A%0A-+Paper+ID%3A+2612.36042%0A-+Title%3A+Large+Decision+Model+and+JEV+as+Recommender+System%3A+A+Diagnostic+Perspective%0A-+URL%3A+http%3A%2F%2Farxiv.org%2Fabs%2F2612.36042v2%0A-+Source%3A+arXiv%0A%0A%23%23+Outputs%0A%0A-+%5Bx%5D+Japanese+translation+HTML%2FMarkdown%0A-+%5Bx%5D+Ochiai-format+summary+slides%0A%0A%23%23+Notes%0A%0ACreated+from+the+Paper+Read+recommendation+page.&labels=paper-generate"
@@ -203,10 +176,34 @@
         "LLM x 推薦",
         "強化学習",
         "新着 arXiv",
-        "10日前の新着"
+        "11日前の新着"
       ],
       "summary": "Alarm-based prescriptive process monitoring techniques augment process-aware information systems with proactive decision support. They raise alarms during ongoing process executions that in turn may trigger process...",
       "requestUrl": "https://github.com/rabbit-313/paper-read/issues/new?title=Generate+translation+and+slides+for+2612.30534&body=%23%23+Paper+generation+request%0A%0A-+Paper+ID%3A+2612.30534%0A-+Title%3A+When+to+KISS+Machine+Learning+Goodbye%3F+An+Experimental+Comparison+of+Alarm-Based+Prescriptive+Process+Monitoring+Techniques%0A-+URL%3A+http%3A%2F%2Farxiv.org%2Fabs%2F2612.30534v1%0A-+Source%3A+arXiv%0A%0A%23%23+Outputs%0A%0A-+%5Bx%5D+Japanese+translation+HTML%2FMarkdown%0A-+%5Bx%5D+Ochiai-format+summary+slides%0A%0A%23%23+Notes%0A%0ACreated+from+the+Paper+Read+recommendation+page.&labels=paper-generate"
+    },
+    {
+      "id": "2612.42339",
+      "title": "DriftSID-Bench: Measuring Semantic-ID Codebook Drift, Head-vs-Cold Trade-Offs, and Serving Physics in Generative Recommendation",
+      "url": "http://arxiv.org/abs/2612.42339v1",
+      "source": "arXiv",
+      "published": "2026-12-25",
+      "authors": [
+        "Rishabh Misra"
+      ],
+      "venue": "",
+      "citationCount": null,
+      "influentialCitationCount": null,
+      "discussionCount": null,
+      "score": 62.0,
+      "reasons": [
+        "推薦システム",
+        "ランキング",
+        "検索・ retrieval",
+        "新着 arXiv",
+        "4日前の新着"
+      ],
+      "summary": "Generative recommenders replace flat million-scale item embedding tables with compact $L$-token Semantic IDs (SIDs) from residual quantization of pretrained content embeddings. Existing offline evaluations share a...",
+      "requestUrl": "https://github.com/rabbit-313/paper-read/issues/new?title=Generate+translation+and+slides+for+2612.42339&body=%23%23+Paper+generation+request%0A%0A-+Paper+ID%3A+2612.42339%0A-+Title%3A+DriftSID-Bench%3A+Measuring+Semantic-ID+Codebook+Drift%2C+Head-vs-Cold+Trade-Offs%2C+and+Serving+Physics+in+Generative+Recommendation%0A-+URL%3A+http%3A%2F%2Farxiv.org%2Fabs%2F2612.42339v1%0A-+Source%3A+arXiv%0A%0A%23%23+Outputs%0A%0A-+%5Bx%5D+Japanese+translation+HTML%2FMarkdown%0A-+%5Bx%5D+Ochiai-format+summary+slides%0A%0A%23%23+Notes%0A%0ACreated+from+the+Paper+Read+recommendation+page.&labels=paper-generate"
     },
     {
       "id": "2612.40566",
@@ -230,7 +227,7 @@
         "ランキング",
         "検索・ retrieval",
         "新着 arXiv",
-        "4日前の新着"
+        "5日前の新着"
       ],
       "summary": "Generative recommendation casts item retrieval as sequence generation, often representing each item as a semantic identifier (SID) composed of discrete codes from learned codebooks. Within each codebook, proximity...",
       "requestUrl": "https://github.com/rabbit-313/paper-read/issues/new?title=Generate+translation+and+slides+for+2612.40566&body=%23%23+Paper+generation+request%0A%0A-+Paper+ID%3A+2612.40566%0A-+Title%3A+Generalizable+Generative+Recommendation+with+Relationship-Aware+Code+Indices%0A-+URL%3A+http%3A%2F%2Farxiv.org%2Fabs%2F2612.40566v1%0A-+Source%3A+arXiv%0A%0A%23%23+Outputs%0A%0A-+%5Bx%5D+Japanese+translation+HTML%2FMarkdown%0A-+%5Bx%5D+Ochiai-format+summary+slides%0A%0A%23%23+Notes%0A%0ACreated+from+the+Paper+Read+recommendation+page.&labels=paper-generate"
